@@ -20,10 +20,27 @@ Open the **Backdrops** tab.
 
 Paint rubbish on the sea floor of the old home.
 
-![An old home with rubbish on the sea floor.](images/step_1.png){:width="450px"}
-
 > [!TIP]
 >
 > Use the shape tools to draw things like bottles, cans and tyres.
 
-**Test:** Check that your rubbish shows on the stage.
+## Step 4
+
+Open the **Code** tab.
+
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
+
+## Step 5
+
+Switch to the **old home** backdrop when the **Green Flag** is clicked.
+
+```blocks3
++when green flag clicked
++switch backdrop to (old home v)
+```
+
+## Now run your code
+
+Click the **Green Flag** and check that your old home with rubbish shows on the stage.
+
+![An old home with rubbish on the sea floor.](images/step_1.png){:width="450px"}

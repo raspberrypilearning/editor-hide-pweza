@@ -39,25 +39,10 @@ switch backdrop to (reef v)
 >
 > Click the drop-down and choose **New message**.
 >
-> ![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
-
-## Step 4
-
-Make Pweza say one more thing.
-
-```blocks3
-when green flag clicked
-go to x: (-189) y: (-116)
-switch costume to (sad v)
-say [My home is full of rubbish!] for (2) seconds
-say [Help me find a new home.] for (2) seconds
-switch backdrop to (reef v)
-broadcast (search for home v)
-+say [Hide from the boat!] for (2) seconds
-```
+> ![The broadcast drop-down with New message.](images/new-message-search.png){:width="450px"}
 
 ## Now run your code
 
-Click the **Green Flag** and check that the backdrop changes to the **reef** and Pweza says Hide from the boat!
+Click the **Green Flag** and check that the backdrop changes to the **reef** after Pweza talks.
 
-![The backdrop changes to the reef and Pweza says Hide from the boat!](images/step_3.gif){:width="450px"}
+![The backdrop changes to the reef after Pweza talks.](images/step_3.gif){:width="450px"}
