@@ -48,6 +48,7 @@ Drop the copy at the bottom of the **left arrow** `if then`{:class="block3contro
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <>
 if <key (right arrow v) pressed?> then
 change x by (15)

@@ -10,10 +10,20 @@ Click on the **pweza sprite**.
 
 ## Step 2
 
-Start a loop when Pweza receives `search for home`{:class="block3events"}.
+Switch to the move1 costume when Pweza receives `search for home`{:class="block3events"}, so Pweza looks happy on the reef.
 
 ```blocks3
 +when I receive [search for home v]
++switch costume to (move1 v)
+```
+
+## Step 3
+
+Add a `repeat until`{:class="block3control"} loop.
+
+```blocks3
+when I receive [search for home v]
+switch costume to (move1 v)
 +repeat until <>
 +end
 ```
@@ -24,36 +34,39 @@ Start a loop when Pweza receives `search for home`{:class="block3events"}.
 >
 > The loop keeps repeating while the gap is empty.
 
-## Step 3
+## Step 4
 
 Add an empty `if then`{:class="block3control"} block inside the loop.
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <>
 +if <> then
 +end
 end
 ```
 
-## Step 4
+## Step 5
 
 Check whether the **right arrow** key is pressed.
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <>
 if <key (right arrow v) pressed?> then
 end
 end
 ```
 
-## Step 5
+## Step 6
 
 Move Pweza `15` steps to the right.
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <>
 if <key (right arrow v) pressed?> then
 +change x by (15)
@@ -63,6 +76,6 @@ end
 
 ## Now run your code
 
-Click the **Green Flag** and press the **right arrow** key to check that Pweza moves to the right.
+Click the **Green Flag** and press the **right arrow** key to check that Pweza switches to the move1 costume and moves to the right.
 
 ![Pweza moves to the right across the reef.](images/step_5.gif){:width="450px"}

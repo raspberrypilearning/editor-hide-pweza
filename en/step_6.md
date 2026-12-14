@@ -16,6 +16,7 @@ Drop the copy below the first `if then`{:class="block3control"} block, inside th
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <>
 if <key (right arrow v) pressed?> then
 change x by (15)
@@ -32,6 +33,7 @@ Change the copy to the **left arrow** key and `-15`.
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <>
 if <key (right arrow v) pressed?> then
 change x by (15)

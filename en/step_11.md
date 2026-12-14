@@ -30,6 +30,7 @@ Play your sound just before the backdrop switches.
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
 start sound (Plunge v)

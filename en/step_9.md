@@ -12,6 +12,7 @@ Stop the loop when Pweza's `x position`{:class="block3motion"} is greater than `
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
 start sound (Plunge v)
@@ -42,6 +43,7 @@ Switch to the **new home** backdrop after the loop.
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
 start sound (Plunge v)

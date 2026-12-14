@@ -48,7 +48,7 @@ Set `camouflage`{:class="block3variables"} to `0` at the start of the script too
 
 ```blocks3
 when I receive [search for home v]
-go to x: (-200) y: (-135)
+go to x: (-189) y: (-116)
 switch costume to (move1 v)
 +set [camouflage v] to (0)
 repeat until <(x position) > (180)>

@@ -16,6 +16,7 @@ Add an empty `if then`{:class="block3control"} block at the bottom of the loop.
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
 start sound (Plunge v)
@@ -50,6 +51,7 @@ Check whether Pweza is touching the **boat**.
 
 ```blocks3
 when I receive [search for home v]
+switch costume to (move1 v)
 repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
 start sound (Plunge v)

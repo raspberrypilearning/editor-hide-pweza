@@ -12,7 +12,8 @@ Switch to the **reef** backdrop when Pweza finishes talking.
 
 ```blocks3
 when green flag clicked
-go to x: (-200) y: (-135)
+go to x: (-189) y: (-116)
+switch costume to (sad v)
 say [My home is full of rubbish!] for (2) seconds
 say [Help me find a new home.] for (2) seconds
 +switch backdrop to (reef v)
@@ -24,7 +25,8 @@ Add a `broadcast`{:class="block3events"} block with a new message called `search
 
 ```blocks3
 when green flag clicked
-go to x: (-200) y: (-135)
+go to x: (-189) y: (-116)
+switch costume to (sad v)
 say [My home is full of rubbish!] for (2) seconds
 say [Help me find a new home.] for (2) seconds
 switch backdrop to (reef v)
@@ -43,7 +45,8 @@ Make Pweza say one more thing.
 
 ```blocks3
 when green flag clicked
-go to x: (-200) y: (-135)
+go to x: (-189) y: (-116)
+switch costume to (sad v)
 say [My home is full of rubbish!] for (2) seconds
 say [Help me find a new home.] for (2) seconds
 switch backdrop to (reef v)

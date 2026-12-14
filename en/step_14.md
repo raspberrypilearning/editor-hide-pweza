@@ -20,12 +20,12 @@ end
 
 ## Step 2
 
-Move Pweza to the start, with the move1 costume, at the top of the script.
+Move Pweza back to the start at the top of the script.
 
 ```blocks3
 when I receive [search for home v]
-+go to x: (-200) y: (-135)
-+switch costume to (move1 v)
++go to x: (-189) y: (-116)
+switch costume to (move1 v)
 repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
 start sound (Plunge v)

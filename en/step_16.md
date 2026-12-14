@@ -18,7 +18,7 @@ Add an empty `if then`{:class="block3control"} block below the **left arrow** `i
 
 ```blocks3
 when I receive [search for home v]
-go to x: (-200) y: (-135)
+go to x: (-189) y: (-116)
 switch costume to (move1 v)
 repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
@@ -83,7 +83,7 @@ Set the **ghost** effect to `camouflage`{:class="block3variables"}, below the ro
 
 ```blocks3
 when I receive [search for home v]
-go to x: (-200) y: (-135)
+go to x: (-189) y: (-116)
 switch costume to (move1 v)
 repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
