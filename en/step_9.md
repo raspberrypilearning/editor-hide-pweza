@@ -1,6 +1,6 @@
-## Find the new home
+## Stay a little visible
 
-The search ends when Pweza reaches the right side of the stage.
+Stop the fading before Pweza disappears.
 
 You're still working on the **pweza sprite**.
 
@@ -8,69 +8,28 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Stop the loop when Pweza's `x position`{:class="block3motion"} is greater than `180`.
+Add an `and`{:class="block3operators"} block to the rock `if then`{:class="block3control"} block.
+
+Put the `touching color`{:class="block3sensing"} block in the left side.
 
 ```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-repeat until <(x position) > (180)>
-if <key (right arrow v) pressed?> then
-start sound (Plunge v)
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <key (left arrow v) pressed?> then
-start sound (Plunge v)
-change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
+if <<touching color [#8e6aa6]?> and <>> then
+change [camouflage v] by (2)
 end
 ```
 
 ## Step 2
 
-Switch to the **new home** backdrop after the loop.
+Add a `less than`{:class="block3operators"} block to the right side, to check that `camouflage`{:class="block3variables"} is less than `70`.
 
 ```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-repeat until <(x position) > (180)>
-if <key (right arrow v) pressed?> then
-start sound (Plunge v)
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
+if <<touching color [#8e6aa6]?> and <(camouflage) < (70)>> then
+change [camouflage v] by (2)
 end
-if <key (left arrow v) pressed?> then
-start sound (Plunge v)
-change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-end
-+switch backdrop to (new home v)
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza to the right side of the stage to check that the backdrop changes to the **new home**.
+Click the **Green Flag** and stay on a rock to check that Pweza fades but does not disappear.
 
-![The backdrop changes to the new home.](images/step_9.gif){:width="450px"}
+![Pweza fades on a rock but does not disappear.](images/step_9.gif){:width="450px"}

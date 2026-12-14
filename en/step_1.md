@@ -43,4 +43,4 @@ Switch to the **old home** backdrop when the **Green Flag** is clicked.
 
 Click the **Green Flag** and check that your old home with rubbish shows on the stage.
 
-![An old home with rubbish on the sea floor.](images/step_1.png){:width="450px"}
+![Pweza in the old home with rubbish on the sea floor.](images/step1.png){:width="450px"}

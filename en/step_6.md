@@ -1,6 +1,6 @@
-## Swim to the left
+## Add a swimming sound
 
-The **left arrow** key works the same way, in the other direction.
+A sound plays each time Pweza moves.
 
 You're still working on the **pweza sprite**.
 
@@ -8,44 +8,68 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Right-click the `if then`{:class="block3control"} block and choose **duplicate**.
+Open the **Sounds** tab.
 
-Drop the copy below the first `if then`{:class="block3control"} block, inside the loop.
-
-![Duplicating the if then block.](images/duplicate-if.gif){:width="450px"}
-
-```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-repeat until <>
-if <key (right arrow v) pressed?> then
-change x by (15)
-end
-+if <key (right arrow v) pressed?> then
-change x by (15)
-+end
-end
-```
+![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
 
 ## Step 2
 
-Change the copy to the **left arrow** key and `-15`.
+Click **Choose a Sound**, then pick a sound you like.
+
+![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
+
+## Step 3
+
+You can edit your sound and cut it shorter using the tools in the **Sounds** tab.
+
+![Editing a sound in the Sounds tab.](images/edit-sound.gif){:width="450px"}
+
+## Step 4
+
+Open the **Code** tab.
+
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
+
+## Step 5
+
+Play your sound when Pweza moves right.
 
 ```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-repeat until <>
 if <key (right arrow v) pressed?> then
++start sound (Plunge v)
 change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
 end
+```
+
+> [!TIP]
+>
+> The sound here is called Plunge.
+>
+> Yours will have the name of the sound you chose.
+
+## Step 6
+
+Play it when Pweza moves left as well.
+
+```blocks3
 if <key (left arrow v) pressed?> then
++start sound (Plunge v)
 change x by (-15)
-end
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
 end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and press the arrow keys to check that Pweza moves left and right.
-
-![Pweza moves left and right.](images/step_6.gif){:width="450px"}
+Click the **Green Flag** and press the arrow keys to check that your sound plays as Pweza moves.

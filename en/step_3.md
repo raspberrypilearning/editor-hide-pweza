@@ -2,13 +2,11 @@
 
 The search for a new home starts on the reef.
 
-## Step 1
-
-Click on the **pweza sprite**.
+You're still working on the **pweza sprite**.
 
 ![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
-## Step 2
+## Step 1
 
 Switch to the **reef** backdrop when Pweza finishes talking.
 
@@ -21,7 +19,7 @@ say [Help me find a new home.] for (2) seconds
 +switch backdrop to (reef v)
 ```
 
-## Step 3
+## Step 2
 
 Add a `broadcast`{:class="block3events"} block with a new message called `search for home`{:class="block3events"}.
 
@@ -39,10 +37,10 @@ switch backdrop to (reef v)
 >
 > Click the drop-down and choose **New message**.
 >
-> ![The broadcast drop-down with New message.](images/new-message-search.png){:width="450px"}
+> ![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
 
 ## Now run your code
 
 Click the **Green Flag** and check that the backdrop changes to the **reef** after Pweza talks.
 
-![The backdrop changes to the reef after Pweza talks.](images/step_3.gif){:width="450px"}
+![Pweza on the reef backdrop.](images/step3.png){:width="450px"}

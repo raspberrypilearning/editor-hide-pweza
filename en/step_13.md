@@ -1,98 +1,42 @@
-## Spotted by the boat
+## Add a spotted sound
 
-The boat has a light.
+A sound plays when the boat spots Pweza.
 
-Pweza is spotted when the light touches Pweza.
-
-## Step 1
-
-Click on the **pweza sprite**.
+You're still working on the **pweza sprite**.
 
 ![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
+## Step 1
+
+Open the **Sounds** tab.
+
+![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
+
 ## Step 2
 
-Add an empty `if then`{:class="block3control"} block at the bottom of the loop.
+Click **Choose a Sound**, then pick a sound you like.
 
-```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-repeat until <(x position) > (180)>
-if <key (right arrow v) pressed?> then
-start sound (Plunge v)
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <key (left arrow v) pressed?> then
-start sound (Plunge v)
-change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-+if <> then
-+end
-end
-start sound (Collect v)
-switch backdrop to (new home v)
-```
+![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
 
 ## Step 3
 
-Check whether Pweza is touching the **boat**.
+Open the **Code** tab.
 
-```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-repeat until <(x position) > (180)>
-if <key (right arrow v) pressed?> then
-start sound (Plunge v)
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <key (left arrow v) pressed?> then
-start sound (Plunge v)
-change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <touching (boat v)?> then
-end
-end
-start sound (Collect v)
-switch backdrop to (new home v)
-```
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
 
 ## Step 4
 
-Switch to the surprise costume, then make Pweza say something.
+Play your sound when Pweza is spotted.
 
 ```blocks3
 if <touching (boat v)?> then
-+switch costume to (surprise v)
-+say [Oh no, spotted!] for (3) seconds
++start sound (Disconnect v)
+switch costume to (surprise v)
+say [Oh no, spotted!] for (3) seconds
+broadcast (search for home v)
 end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza under the boat's light to check that Pweza switches to the surprise costume and says Oh no, spotted!
-
-![Pweza switches to the surprise costume under the boat's light.](images/step_13.gif){:width="450px"}
+Click the **Green Flag** and move Pweza under the boat's light to check that your sound plays.

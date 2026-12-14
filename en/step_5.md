@@ -1,81 +1,82 @@
-## Swim to the right
+## Animate the swim
 
-The player uses the arrow keys to move Pweza across the reef.
+Pweza has three costumes for swimming.
 
-## Step 1
+Switch between them each time Pweza moves.
 
-Click on the **pweza sprite**.
+You're still working on the **pweza sprite**.
 
 ![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
-## Step 2
+## Step 1
 
-Switch to the move1 costume when Pweza receives `search for home`{:class="block3events"}, so Pweza looks happy on the reef.
+Switch to the move2 costume and wait a short time after Pweza moves right.
 
 ```blocks3
-+when I receive [search for home v]
-+switch costume to (move1 v)
+if <key (right arrow v) pressed?> then
+change x by (15)
++switch costume to (move2 v)
++wait (0.1) seconds
+end
 ```
 
-## Step 3
+## Step 2
 
-Add a `repeat until`{:class="block3control"} loop.
+Add the move3 costume, then move2 again, each with a short wait.
 
 ```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-+repeat until <>
-+end
+if <key (right arrow v) pressed?> then
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
++switch costume to (move3 v)
++wait (0.1) seconds
++switch costume to (move2 v)
++wait (0.1) seconds
+end
 ```
 
 > [!TIP]
 >
-> Leave the gap in the `repeat until`{:class="block3control"} block empty.
->
-> The loop keeps repeating while the gap is empty.
+> Try your own order of costumes, or draw a new costume in the **Costumes** tab.
+
+## Step 3
+
+Right-click the first `switch costume`{:class="block3looks"} block and choose **duplicate**.
+
+![Duplicating the switch costume block.](images/duplicate-animate.png){:width="450px"}
 
 ## Step 4
 
-Add an empty `if then`{:class="block3control"} block inside the loop.
+Drop the copy at the bottom of the **left arrow** `if then`{:class="block3control"} block.
 
 ```blocks3
 when I receive [search for home v]
 switch costume to (move1 v)
-repeat until <>
-+if <> then
-+end
-end
-```
-
-## Step 5
-
-Check whether the **right arrow** key is pressed.
-
-```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-repeat until <>
+repeat until <touching color [#b4463e]?>
 if <key (right arrow v) pressed?> then
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
 end
-end
-```
-
-## Step 6
-
-Move Pweza `15` steps to the right.
-
-```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-repeat until <>
-if <key (right arrow v) pressed?> then
-+change x by (15)
+if <key (left arrow v) pressed?> then
+change x by (-15)
++switch costume to (move2 v)
++wait (0.1) seconds
++switch costume to (move3 v)
++wait (0.1) seconds
++switch costume to (move2 v)
++wait (0.1) seconds
 end
 end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and press the **right arrow** key to check that Pweza switches to the move1 costume and moves to the right.
+Click the **Green Flag** and press the arrow keys to check that Pweza's costume changes as Pweza moves.
 
-![Pweza moves to the right across the reef.](images/step_5.gif){:width="450px"}
+![Pweza's costume changes as Pweza moves.](images/step_5.gif){:width="450px"}

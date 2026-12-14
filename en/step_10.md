@@ -1,33 +1,52 @@
-## Move in
+## Move the boat
 
-Pweza moves into the new home.
-
-You're still working on the **pweza sprite**.
-
-![pweza sprite](images/pweza-sprite.png){:width="100px"}
+A boat moves across the top of the reef while Pweza looks for a home.
 
 ## Step 1
 
-Move Pweza to the middle of the stage when the backdrop switches to **new home**.
+Click on the **boat sprite**.
 
-```blocks3
-+when backdrop switches to [new home v]
-+go to x: (0) y: (-140)
-```
+![boat sprite](images/boat-sprite.png){:width="100px"}
 
 ## Step 2
 
-Switch to the move1 costume, then make Pweza say something.
+Hide the boat when the **Green Flag** is clicked.
 
 ```blocks3
-when backdrop switches to [new home v]
-go to x: (0) y: (-140)
-+switch costume to (move1 v)
-+say [My new home!]
++when green flag clicked
++hide
 ```
+
+## Step 3
+
+Show the boat at the top right of the stage when it receives `search for home`{:class="block3events"}.
+
+```blocks3
++when I receive [search for home v]
++go to x: (260) y: (170)
++show
+```
+
+## Step 4
+
+Make the boat glide to the left, then back to the right, forever.
+
+```blocks3
+when I receive [search for home v]
+go to x: (260) y: (170)
+show
++forever
+glide (pick random (10) to (14)) secs to x: (-280) y: (170)
+glide (pick random (10) to (14)) secs to x: (280) y: (170)
++end
+```
+
+> [!TIP]
+>
+> The `pick random`{:class="block3operators"} block makes each trip across the stage take a different time.
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza to the right side of the stage to check that Pweza moves into the new home and says My new home!
+Click the **Green Flag** and check that the boat shows when the backdrop changes to the **reef**, then glides across the top of the stage and back.
 
-![Pweza moves into the new home and says My new home!](images/step_10.gif){:width="450px"}
+![The boat glides across the top of the reef.](images/step_10.gif){:width="450px"}

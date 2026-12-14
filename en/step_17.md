@@ -1,6 +1,6 @@
-## Show Pweza again
+## Add a home sound
 
-Pweza stays faded after moving off the rock.
+A sound plays when Pweza finds the new home.
 
 You're still working on the **pweza sprite**.
 
@@ -8,50 +8,32 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Set `camouflage`{:class="block3variables"} to `0` when Pweza moves right.
+Open the **Sounds** tab.
 
-```blocks3
-if <key (right arrow v) pressed?> then
-+set [camouflage v] to (0)
-start sound (Plunge v)
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-```
+![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
 
 ## Step 2
 
-Make the same change when Pweza moves left.
+Click **Choose a Sound**, then pick a sound you like.
 
-```blocks3
-if <key (left arrow v) pressed?> then
-+set [camouflage v] to (0)
-start sound (Plunge v)
-change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-```
+![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
 
 ## Step 3
 
-Set `camouflage`{:class="block3variables"} to `0` at the start of the script too, so Pweza starts each search fully visible.
+Open the **Code** tab.
+
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
+
+## Step 4
+
+Play your sound just before the backdrop switches.
 
 ```blocks3
 when I receive [search for home v]
 go to x: (-189) y: (-116)
 switch costume to (move1 v)
-+set [camouflage v] to (0)
-repeat until <(x position) > (180)>
+set [camouflage v] to (0)
+repeat until <touching color [#b4463e]?>
 if <key (right arrow v) pressed?> then
 set [camouflage v] to (0)
 start sound (Plunge v)
@@ -74,23 +56,21 @@ wait (0.1) seconds
 switch costume to (move2 v)
 wait (0.1) seconds
 end
-if <touching color [#8e6aa6]?> then
+if <<touching color [#8e6aa6]?> and <(camouflage) < (70)>> then
 change [camouflage v] by (2)
 end
 set [ghost v] effect to (camouflage)
-if <touching (boat v)?> then
+if <<touching (boat v)?> and <(camouflage) < (70)>> then
 start sound (Disconnect v)
 switch costume to (surprise v)
 say [Oh no, spotted!] for (3) seconds
 broadcast (search for home v)
 end
 end
-start sound (Collect v)
++start sound (Collect v)
 switch backdrop to (new home v)
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and stay on a rock until Pweza fades, then press an arrow key to check that Pweza shows again.
-
-![Pweza fades on a rock, then shows again when moving.](images/step_17.gif){:width="450px"}
+Click the **Green Flag** and move Pweza to the home on the reef to check that your sound plays.

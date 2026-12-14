@@ -10,22 +10,21 @@ steps:
       - engaged
   - title: Meet Pweza
   - title: Go to the reef
-  - title: Move the boat
-  - title: Swim to the right
-  - title: Swim to the left
+  - title: Swim left and right
   - title: Animate the swim
   - title: Add a swimming sound
+  - title: Fade on the rocks
+  - title: Show Pweza again
+  - title: Stay a little visible
+  - title: Move the boat
+  - title: Spotted by the boat
+  - title: Back to the start
+  - title: Add a spotted sound
+  - title: Hide from the boat
   - title: Find the new home
   - title: Move in
   - title: Add a home sound
   - title: Hide the boat
-  - title: Spotted by the boat
-  - title: Back to the start
-  - title: Add a spotted sound
-  - title: Fade on the rocks
-  - title: Show Pweza again
-  - title: Stay a little visible
-  - title: Hide from the boat
   - title: Decorate the reef
   - title: Decorate the new home
     completion:
