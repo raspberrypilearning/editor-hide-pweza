@@ -1,6 +1,6 @@
-## Go to the reef
+## Swim to the right
 
-The search for a new home starts on the reef.
+The player uses the arrow keys to move Pweza across the reef.
 
 ## Step 1
 
@@ -10,51 +10,59 @@ Click on the **pweza sprite**.
 
 ## Step 2
 
-Switch to the **reef** backdrop when Pweza finishes talking.
+Start a loop when Pweza receives `search for home`{:class="block3events"}.
 
 ```blocks3
-when green flag clicked
-go to x: (-200) y: (-135)
-say [My home is full of rubbish!] for (2) seconds
-say [Help me find a new home.] for (2) seconds
-+switch backdrop to (reef v)
-```
-
-## Step 3
-
-Add a `broadcast`{:class="block3events"} block with a new message called `search for home`{:class="block3events"}.
-
-```blocks3
-when green flag clicked
-go to x: (-200) y: (-135)
-say [My home is full of rubbish!] for (2) seconds
-say [Help me find a new home.] for (2) seconds
-switch backdrop to (reef v)
-+broadcast (search for home v)
++when I receive [search for home v]
++repeat until <>
++end
 ```
 
 > [!TIP]
 >
-> Click the drop-down and choose **New message**.
+> Leave the gap in the `repeat until`{:class="block3control"} block empty.
 >
-> ![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
+> The loop keeps repeating while the gap is empty.
+
+## Step 3
+
+Add an empty `if then`{:class="block3control"} block inside the loop.
+
+```blocks3
+when I receive [search for home v]
+repeat until <>
++if <> then
++end
+end
+```
 
 ## Step 4
 
-Make Pweza say one more thing.
+Check whether the **right arrow** key is pressed.
 
 ```blocks3
-when green flag clicked
-go to x: (-200) y: (-135)
-say [My home is full of rubbish!] for (2) seconds
-say [Help me find a new home.] for (2) seconds
-switch backdrop to (reef v)
-broadcast (search for home v)
-+say [Hide from the boat!] for (2) seconds
+when I receive [search for home v]
+repeat until <>
+if <key (right arrow v) pressed?> then
+end
+end
+```
+
+## Step 5
+
+Move Pweza `15` steps to the right.
+
+```blocks3
+when I receive [search for home v]
+repeat until <>
+if <key (right arrow v) pressed?> then
++change x by (15)
+end
+end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and check that the backdrop changes to the **reef** and Pweza says Hide from the boat!
+Click the **Green Flag** and press the **right arrow** key to check that Pweza moves to the right.
 
-![The backdrop changes to the reef and Pweza says Hide from the boat!](images/step_5.gif){:width="450px"}
+![Pweza moves to the right across the reef.](images/step_5.gif){:width="450px"}

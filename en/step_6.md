@@ -1,52 +1,49 @@
-## Move the boat
+## Swim to the left
 
-A boat moves across the top of the reef while Pweza looks for a home.
+The **left arrow** key works the same way, in the other direction.
+
+You're still working on the **pweza sprite**.
+
+![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
 ## Step 1
 
-Click on the **boat sprite**.
+Right-click the `if then`{:class="block3control"} block and choose **duplicate**.
 
-![boat sprite](images/boat-sprite.png){:width="100px"}
+Drop the copy below the first `if then`{:class="block3control"} block, inside the loop.
 
-## Step 2
-
-Hide the boat when the **Green Flag** is clicked.
-
-```blocks3
-+when green flag clicked
-+hide
-```
-
-## Step 3
-
-Show the boat at the top right of the stage when it receives `search for home`{:class="block3events"}.
-
-```blocks3
-+when I receive [search for home v]
-+go to x: (260) y: (170)
-+show
-```
-
-## Step 4
-
-Make the boat glide to the left, then back to the right, forever.
+![Duplicating the if then block.](images/duplicate-if.gif){:width="450px"}
 
 ```blocks3
 when I receive [search for home v]
-go to x: (260) y: (170)
-show
-+forever
-glide (pick random (10) to (14)) secs to x: (-280) y: (170)
-glide (pick random (10) to (14)) secs to x: (280) y: (170)
+repeat until <>
+if <key (right arrow v) pressed?> then
+change x by (15)
+end
++if <key (right arrow v) pressed?> then
+change x by (15)
 +end
+end
 ```
 
-> [!TIP]
->
-> The `pick random`{:class="block3operators"} block makes each trip across the stage take a different time.
+## Step 2
+
+Change the copy to the **left arrow** key and `-15`.
+
+```blocks3
+when I receive [search for home v]
+repeat until <>
+if <key (right arrow v) pressed?> then
+change x by (15)
+end
+if <key (left arrow v) pressed?> then
+change x by (-15)
+end
+end
+```
 
 ## Now run your code
 
-Click the **Green Flag** and check that the boat shows when the backdrop changes to the **reef**, then glides across the top of the stage and back.
+Click the **Green Flag** and press the arrow keys to check that Pweza moves left and right.
 
-![The boat glides across the top of the reef.](images/step_6.gif){:width="450px"}
+![Pweza moves left and right.](images/step_6.gif){:width="450px"}

@@ -2,7 +2,7 @@
 
 Pweza the octopus needs a new home.
 
-The starter project is open beside these instructions, with the pweza and boat sprites ready to use.
+The starter project is open beside these instructions, with the pweza and boat sprites and three backdrops ready to use.
 
 ## Step 1
 
@@ -21,7 +21,7 @@ Move Pweza to the bottom left of the stage when the **Green Flag** is clicked.
 
 ## Step 3
 
-Make Pweza say two things, one after the other.
+Make Pweza introduce the game.
 
 ```blocks3
 when green flag clicked

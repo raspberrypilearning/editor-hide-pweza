@@ -8,16 +8,13 @@ steps:
   - title: Meet Pweza
     completion:
       - engaged
-  - title: Paint the old home
-  - title: Paint the reef
-  - title: Start in the old home
   - title: Go to the reef
+  - title: Start in the old home
   - title: Move the boat
   - title: Swim to the right
   - title: Swim to the left
   - title: Animate the swim
   - title: Add a swimming sound
-  - title: Paint the new home
   - title: Find the new home
   - title: Move in
   - title: Add a home sound
@@ -29,6 +26,9 @@ steps:
   - title: Show Pweza again
   - title: Stay a little visible
   - title: Hide from the boat
+  - title: Decorate the old home
+  - title: Decorate the reef
+  - title: Decorate the new home
     completion:
       - internal
   - title: Challenges

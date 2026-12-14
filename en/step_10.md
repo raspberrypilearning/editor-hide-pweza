@@ -1,6 +1,6 @@
-## Add a swimming sound
+## Move in
 
-A sound plays each time Pweza moves.
+Pweza moves into the new home.
 
 You're still working on the **pweza sprite**.
 
@@ -8,56 +8,26 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Open the **Sounds** tab.
+Move Pweza to the middle of the stage when the backdrop switches to **new home**.
 
-![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
+```blocks3
++when backdrop switches to [new home v]
++go to x: (0) y: (-140)
+```
 
 ## Step 2
 
-Click **Choose a Sound**, then pick a sound you like.
-
-![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
-
-## Step 3
-
-Open the **Code** tab.
-
-![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
-
-## Step 4
-
-Play your sound when Pweza moves right.
+Switch to the move1 costume, then make Pweza say something.
 
 ```blocks3
-if <key (right arrow v) pressed?> then
-+start sound (Plunge v)
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-```
-
-## Step 5
-
-Play it when Pweza moves left as well.
-
-```blocks3
-if <key (left arrow v) pressed?> then
-+start sound (Plunge v)
-change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
+when backdrop switches to [new home v]
+go to x: (0) y: (-140)
++switch costume to (move1 v)
++say [My new home!]
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and press the arrow keys to check that your sound plays as Pweza moves.
+Click the **Green Flag** and move Pweza to the right side of the stage to check that Pweza moves into the new home and says My new home!
+
+![Pweza moves into the new home and says My new home!](images/step_10.gif){:width="450px"}

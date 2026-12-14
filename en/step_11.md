@@ -1,31 +1,61 @@
-## Paint the new home
+## Add a home sound
 
-Pweza's new home is at the end of the reef.
+A sound plays when Pweza finds the new home.
+
+You're still working on the **pweza sprite**.
+
+![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
 ## Step 1
 
-Click on the **Stage**.
+Open the **Sounds** tab.
 
-![stage](images/stage-sprite.png){:width="100px"}
+![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
 
 ## Step 2
 
-Open the **Backdrops** tab.
+Click **Choose a Sound**, then pick a sound you like.
 
-![The Backdrops tab in Scratch.](images/backdrops-tab.png){:width="450px"}
+![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
 
 ## Step 3
 
-Click on the **new home** backdrop.
+Open the **Code** tab.
 
-It is empty and ready to paint.
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
 
 ## Step 4
 
-Paint Pweza's new home.
+Play your sound just before the backdrop switches.
 
-Leave space in the middle of the sea floor for Pweza.
+```blocks3
+when I receive [search for home v]
+repeat until <(x position) > (180)>
+if <key (right arrow v) pressed?> then
+start sound (Plunge v)
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+if <key (left arrow v) pressed?> then
+start sound (Plunge v)
+change x by (-15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+end
++start sound (Collect v)
+switch backdrop to (new home v)
+```
 
-![A new home on a clean sea floor.](images/step_11.png){:width="450px"}
+## Now run your code
 
-**Test:** Check that your new home shows on the stage.
+Click the **Green Flag** and move Pweza to the right side of the stage to check that your sound plays.

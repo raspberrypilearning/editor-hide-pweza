@@ -1,35 +1,25 @@
-## Stay a little visible
+## Decorate the reef
 
-Stop the fading before Pweza disappears.
+Add your own ideas to the reef.
 
-You're still working on the **pweza sprite**.
+You're still working on the **Stage**.
 
-![pweza sprite](images/pweza-sprite.png){:width="100px"}
+![stage](images/stage-sprite.png){:width="100px"}
 
 ## Step 1
 
-Add an `and`{:class="block3operators"} block to the rock `if then`{:class="block3control"} block.
-
-Put the `touching color`{:class="block3sensing"} block in the left side.
-
-```blocks3
-if <<touching color [#8e6aa6]?> and <>> then
-change [camouflage v] by (2)
-end
-```
+Click on the **reef** backdrop.
 
 ## Step 2
 
-Add a `less than`{:class="block3operators"} block to the right side, to check that `camouflage`{:class="block3variables"} is less than `70`.
+Paint the reef, for example with seaweed, shells and fish.
 
-```blocks3
-if <<touching color [#8e6aa6]?> and <(camouflage) < (70)>> then
-change [camouflage v] by (2)
-end
-```
+![A reef with seaweed and a coral home.](images/step_21.png){:width="450px"}
+
+> [!TIP]
+>
+> Keep the rocks the same purple, so Pweza can still hide on them.
 
 ## Now run your code
 
-Click the **Green Flag** and stay on a rock to check that Pweza fades but does not disappear.
-
-![Pweza fades on a rock but does not disappear.](images/step_21.gif){:width="450px"}
+Click the **Green Flag** and stay on a purple rock to check that Pweza still fades.
