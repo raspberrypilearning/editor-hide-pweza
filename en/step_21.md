@@ -1,29 +1,23 @@
-## Challenges
+## Decorate the new home
 
-Make the game your own.
+Make the new home a place Pweza wants to live.
 
-## More hiding places
+You're still working on the **Stage**.
 
-Paint more purple rocks on the reef backdrop.
+![The Stage with the reef backdrop.](images/stage-step3.png){:width="100px"}
 
-Use the same purple, so Pweza can hide on them too.
+## Step 1
 
-## Two boats
+Click on the **new home** backdrop.
 
-Duplicate the boat and give it different glide times.
+## Step 2
 
-The two boats cross the reef at different speeds, so the player has to watch both.
+Paint Pweza's new home.
 
-## Harder to hide
+Leave space in the middle of the sea floor for Pweza.
 
-Make the camouflage change more slowly, so Pweza has to stay still for longer.
+![A new home with seaweed on a clean sea floor.](images/step_21.png){:width="450px"}
 
-## Count the times spotted
+## Now run your code
 
-Make a variable that counts how many times the boat spots Pweza.
-
-## Welcome to the new home
-
-Add another sea creature to the new home.
-
-Make it say hello when Pweza arrives.
+Click the **Green Flag** and move Pweza to the home on the reef to check that your new home shows.

@@ -1,8 +1,6 @@
-## Animate the swim
+## Swim left
 
-Pweza has three costumes for swimming.
-
-Switch between them each time Pweza moves.
+The player uses the left arrow key to move Pweza back.
 
 You're still working on the **pweza sprite**.
 
@@ -10,45 +8,15 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Switch to the move2 costume and wait a short time after Pweza moves right.
+Right-click the `if then`{:class="block3control"} block and choose **duplicate**.
 
-```blocks3
-if <key (right arrow v) pressed?> then
-change x by (15)
-+switch costume to (move2 v)
-+wait (0.1) seconds
-end
-```
+Drop the copy below the first `if then`{:class="block3control"} block.
+
+![Duplicating the if then block.](images/duplicate-if.gif){:width="450px"}
 
 ## Step 2
 
-Add the move3 costume, then move2 again, each with a short wait.
-
-```blocks3
-if <key (right arrow v) pressed?> then
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-+switch costume to (move3 v)
-+wait (0.1) seconds
-+switch costume to (move2 v)
-+wait (0.1) seconds
-end
-```
-
-> [!TIP]
->
-> Try your own order of costumes, or draw a new costume in the **Costumes** tab.
-
-## Step 3
-
-Right-click the first `switch costume`{:class="block3looks"} block and choose **duplicate**.
-
-![Duplicating the switch costume block.](images/duplicate-animate.png){:width="450px"}
-
-## Step 4
-
-Drop the copy at the bottom of the **left arrow** `if then`{:class="block3control"} block.
+Make the copy move Pweza left.
 
 ```blocks3
 when I receive [search for home v]
@@ -56,27 +24,15 @@ switch costume to (move1 v)
 repeat until <touching color [#b4463e]?>
 if <key (right arrow v) pressed?> then
 change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
 end
-if <key (left arrow v) pressed?> then
++if <key (left arrow v) pressed?> then
 change x by (-15)
-+switch costume to (move2 v)
-+wait (0.1) seconds
-+switch costume to (move3 v)
-+wait (0.1) seconds
-+switch costume to (move2 v)
-+wait (0.1) seconds
-end
++end
 end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and press the arrow keys to check that Pweza's costume changes as Pweza moves.
+Click the **Green Flag** and press the arrow keys to check that Pweza moves left and right.
 
-![Pweza's costume changes as Pweza moves.](images/step_5.gif){:width="450px"}
+![Pweza moves left and right.](images/step_5.gif){:width="450px"}

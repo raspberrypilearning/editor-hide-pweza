@@ -1,23 +1,35 @@
-## Decorate the new home
+## Decorate the reef
 
-Make the new home a place Pweza wants to live.
+The reef in the starter is simple.
 
-You're still working on the **Stage**.
-
-![The Stage with the reef backdrop.](images/stage-step3.png){:width="100px"}
+Paint it to make the game your own.
 
 ## Step 1
 
-Click on the **new home** backdrop.
+Click on the **Stage**.
+
+![The Stage with the reef backdrop.](images/stage-step3.png){:width="100px"}
 
 ## Step 2
 
-Paint Pweza's new home.
+Open the **Backdrops** tab.
 
-Leave space in the middle of the sea floor for Pweza.
+![The Backdrops tab in Scratch.](images/backdrops-tab.png){:width="450px"}
 
-![A new home with seaweed on a clean sea floor.](images/step_20.png){:width="450px"}
+## Step 3
+
+Click on the **reef** backdrop.
+
+## Step 4
+
+Paint the reef, for example with seaweed, shells and fish.
+
+![A reef with seaweed and a coral home.](images/step_20.png){:width="450px"}
+
+> [!TIP]
+>
+> Keep the rocks the same purple, so Pweza can still hide on them.
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza to the home on the reef to check that your new home shows.
+Click the **Green Flag** and stay on a purple rock to check that Pweza still fades.

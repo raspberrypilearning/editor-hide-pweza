@@ -1,6 +1,6 @@
-## Swim left and right
+## Swim right
 
-The player uses the arrow keys to move Pweza across the reef to the home.
+The player uses the right arrow key to move Pweza across the reef to the home.
 
 You're still working on the **pweza sprite**.
 
@@ -8,7 +8,7 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Switch to the move1 costume when Pweza receives `search for home`{:class="block3events"}, so Pweza looks happy on the reef.
+Make Pweza look happy when the search starts.
 
 ```blocks3
 +when I receive [search for home v]
@@ -17,7 +17,7 @@ Switch to the move1 costume when Pweza receives `search for home`{:class="block3
 
 ## Step 2
 
-Add an empty `if then`{:class="block3control"} block.
+Make Pweza check for a key press.
 
 ```blocks3
 when I receive [search for home v]
@@ -28,7 +28,7 @@ switch costume to (move1 v)
 
 ## Step 3
 
-Check whether the **right arrow** key is pressed.
+Check for the **right arrow** key.
 
 ```blocks3
 when I receive [search for home v]
@@ -39,7 +39,7 @@ end
 
 ## Step 4
 
-Move Pweza `15` steps to the right.
+Make Pweza move right when the key is pressed.
 
 ```blocks3
 when I receive [search for home v]
@@ -51,30 +51,7 @@ end
 
 ## Step 5
 
-Right-click the `if then`{:class="block3control"} block and choose **duplicate**.
-
-Drop the copy below the first `if then`{:class="block3control"} block.
-
-![Duplicating the if then block.](images/duplicate-if.gif){:width="450px"}
-
-## Step 6
-
-Change the copy to the **left arrow** key and `-15`.
-
-```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-if <key (right arrow v) pressed?> then
-change x by (15)
-end
-+if <key (left arrow v) pressed?> then
-change x by (-15)
-+end
-```
-
-## Step 7
-
-Add a `repeat until`{:class="block3control"} loop around both `if then`{:class="block3control"} blocks, so the keys keep working.
+Keep checking the key, so Pweza can move more than once.
 
 ```blocks3
 when I receive [search for home v]
@@ -83,15 +60,12 @@ switch costume to (move1 v)
 if <key (right arrow v) pressed?> then
 change x by (15)
 end
-if <key (left arrow v) pressed?> then
-change x by (-15)
-end
 +end
 ```
 
-## Step 8
+## Step 6
 
-Add a `touching color`{:class="block3sensing"} block to the gap in `repeat until`{:class="block3control"}.
+Stop checking when Pweza reaches the home.
 
 Click on the colour, then use the eyedropper to pick the red of the home on the reef.
 
@@ -104,14 +78,11 @@ repeat until <touching color [#b4463e]?>
 if <key (right arrow v) pressed?> then
 change x by (15)
 end
-if <key (left arrow v) pressed?> then
-change x by (-15)
-end
 end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and press the arrow keys to check that Pweza moves left and right, and stops at the home.
+Click the **Green Flag** and press the right arrow key to check that Pweza moves right and stops at the home.
 
-![Pweza moves left and right, then stops at the home.](images/step_4.gif){:width="450px"}
+![Pweza moves right, then stops at the home.](images/step_4.gif){:width="450px"}

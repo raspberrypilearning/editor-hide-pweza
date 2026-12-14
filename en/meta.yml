@@ -10,7 +10,8 @@ steps:
       - engaged
   - title: Meet Pweza
   - title: Go to the reef
-  - title: Swim left and right
+  - title: Swim right
+  - title: Swim left
   - title: Animate the swim
   - title: Add a swimming sound
   - title: Fade on the rocks

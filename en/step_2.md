@@ -12,7 +12,7 @@ Click on the **pweza sprite**.
 
 Pweza already moves to the bottom left of the stage when the **Green Flag** is clicked.
 
-Switch to the sad costume, so Pweza looks sad in the old home.
+Make Pweza look sad in the old home.
 
 ```blocks3
 when green flag clicked

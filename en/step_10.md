@@ -1,52 +1,33 @@
-## Move the boat
+## Stay a little visible
 
-A boat moves across the top of the reef while Pweza looks for a home.
+Stop the fading before Pweza disappears.
+
+You're still working on the **pweza sprite**.
+
+![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
 ## Step 1
 
-Click on the **boat sprite**.
+Use an `and`{:class="block3operators"} block, so the rock check can check two things.
 
-![boat sprite](images/boat-sprite.png){:width="100px"}
+```blocks3
+if <<touching color [#8e6aa6]?> and <>> then
+change [camouflage v] by (2)
+end
+```
 
 ## Step 2
 
-Hide the boat when the **Green Flag** is clicked.
+Only fade while the camouflage is less than `70`.
 
 ```blocks3
-+when green flag clicked
-+hide
+if <<touching color [#8e6aa6]?> and <(camouflage) < (70)>> then
+change [camouflage v] by (2)
+end
 ```
-
-## Step 3
-
-Show the boat at the top right of the stage when it receives `search for home`{:class="block3events"}.
-
-```blocks3
-+when I receive [search for home v]
-+go to x: (260) y: (170)
-+show
-```
-
-## Step 4
-
-Make the boat glide to the left, then back to the right, forever.
-
-```blocks3
-when I receive [search for home v]
-go to x: (260) y: (170)
-show
-+forever
-glide (pick random (10) to (14)) secs to x: (-280) y: (170)
-glide (pick random (10) to (14)) secs to x: (280) y: (170)
-+end
-```
-
-> [!TIP]
->
-> The `pick random`{:class="block3operators"} block makes each trip across the stage take a different time.
 
 ## Now run your code
 
-Click the **Green Flag** and check that the boat shows when the backdrop changes to the **reef**, then glides across the top of the stage and back.
+Click the **Green Flag** and stay on a rock to check that Pweza fades but does not disappear.
 
-![The boat glides across the top of the reef.](images/step_10.gif){:width="450px"}
+![Pweza fades on a rock but does not disappear.](images/step_10.gif){:width="450px"}

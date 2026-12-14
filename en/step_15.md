@@ -1,57 +1,54 @@
-## Find the new home
+## Hide from the boat
 
-The search ends when Pweza reaches the home on the reef.
+The boat only spots Pweza when Pweza is not camouflaged.
 
 You're still working on the **pweza sprite**.
 
 ![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
-Switch to the **new home** backdrop after the loop.
+## Step 1
+
+Use an `and`{:class="block3operators"} block, so the boat check can check two things.
 
 ```blocks3
-when I receive [search for home v]
-go to x: (-189) y: (-116)
-switch costume to (move1 v)
-set [camouflage v] to (0)
-repeat until <touching color [#b4463e]?>
-if <key (right arrow v) pressed?> then
-set [camouflage v] to (0)
-start sound (Plunge v)
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
+if <<touching (boat v)?> and <>> then
+start sound (Disconnect v)
+switch costume to (surprise v)
+say [Oh no, spotted!] for (3) seconds
+broadcast (search for home v)
 end
-if <key (left arrow v) pressed?> then
-set [camouflage v] to (0)
-start sound (Plunge v)
-change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <<touching color [#8e6aa6]?> and <(camouflage) < (70)>> then
-change [camouflage v] by (2)
-end
-set [ghost v] effect to (camouflage)
+```
+
+## Step 2
+
+Only spot Pweza while the camouflage is less than `70`.
+
+```blocks3
 if <<touching (boat v)?> and <(camouflage) < (70)>> then
 start sound (Disconnect v)
 switch costume to (surprise v)
 say [Oh no, spotted!] for (3) seconds
 broadcast (search for home v)
 end
-end
-+switch backdrop to (new home v)
+```
+
+## Step 3
+
+Make Pweza tell the player to hide from the boat, after the search starts.
+
+```blocks3
+when green flag clicked
+go to x: (-189) y: (-116)
+switch costume to (sad v)
+say [My home is full of rubbish!] for (2) seconds
+say [Help me find a new home.] for (2) seconds
+switch backdrop to (reef v)
+broadcast (search for home v)
++say [Hide from the boat!] for (2) seconds
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza to the home on the reef to check that the backdrop changes to the **new home**.
+Click the **Green Flag** and check that Pweza says Hide from the boat!, then stay on a rock until Pweza fades to check that the boat's light passes over without spotting Pweza.
 
-![The backdrop changes to the new home.](images/step_15.gif){:width="450px"}
+![The boat's light passes over Pweza on a rock.](images/step_15.gif){:width="450px"}

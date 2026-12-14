@@ -32,7 +32,7 @@ Open the **Code** tab.
 
 ## Step 5
 
-Switch to the **old home** backdrop when the **Green Flag** is clicked.
+Make the game start in the **old home**.
 
 ```blocks3
 +when green flag clicked

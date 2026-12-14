@@ -8,7 +8,7 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Switch to the **reef** backdrop when Pweza finishes talking.
+Take Pweza to the **reef** after Pweza finishes talking.
 
 ```blocks3
 when green flag clicked
@@ -21,7 +21,7 @@ say [Help me find a new home.] for (2) seconds
 
 ## Step 2
 
-Add a `broadcast`{:class="block3events"} block with a new message called `search for home`{:class="block3events"}.
+Start the search with a new message called `search for home`{:class="block3events"}.
 
 ```blocks3
 when green flag clicked

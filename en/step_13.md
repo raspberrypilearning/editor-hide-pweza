@@ -1,6 +1,6 @@
-## Add a spotted sound
+## Back to the start
 
-A sound plays when the boat spots Pweza.
+Pweza goes back to the start after being spotted.
 
 You're still working on the **pweza sprite**.
 
@@ -8,35 +8,62 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Open the **Sounds** tab.
-
-![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
-
-## Step 2
-
-Click **Choose a Sound**, then pick a sound you like.
-
-![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
-
-## Step 3
-
-Open the **Code** tab.
-
-![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
-
-## Step 4
-
-Play your sound when Pweza is spotted.
+Start the search again.
 
 ```blocks3
 if <touching (boat v)?> then
-+start sound (Disconnect v)
+switch costume to (surprise v)
+say [Oh no, spotted!] for (3) seconds
++broadcast (search for home v)
+end
+```
+
+## Step 2
+
+Make each search start with Pweza back at the start.
+
+```blocks3
+when I receive [search for home v]
++go to x: (-189) y: (-116)
+switch costume to (move1 v)
+set [camouflage v] to (0)
+repeat until <touching color [#b4463e]?>
+if <key (right arrow v) pressed?> then
+set [camouflage v] to (0)
+start sound (Plunge v)
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+if <key (left arrow v) pressed?> then
+set [camouflage v] to (0)
+start sound (Plunge v)
+change x by (-15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+if <<touching color [#8e6aa6]?> and <(camouflage) < (70)>> then
+change [camouflage v] by (2)
+end
+set [ghost v] effect to (camouflage)
+if <touching (boat v)?> then
 switch costume to (surprise v)
 say [Oh no, spotted!] for (3) seconds
 broadcast (search for home v)
+end
 end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza under the boat's light to check that your sound plays.
+Click the **Green Flag** and move Pweza under the boat's light to check that Pweza goes back to the start.
+
+![Pweza goes back to the start after being spotted.](images/step_13.gif){:width="450px"}
