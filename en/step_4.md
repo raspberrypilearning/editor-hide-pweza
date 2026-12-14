@@ -51,12 +51,12 @@ end
 
 ## Step 5
 
-Keep checking the key, so Pweza can move more than once.
+Keep checking the key until Pweza touches a colour.
 
 ```blocks3
 when I receive [search for home v]
 switch costume to (move1 v)
-+repeat until <>
++repeat until <touching color [#ffff00]?>
 if <key (right arrow v) pressed?> then
 change x by (15)
 end
@@ -65,21 +65,9 @@ end
 
 ## Step 6
 
-Stop checking when Pweza reaches the home.
-
 Click on the colour, then use the eyedropper to pick the red of the home on the reef.
 
 ![Using the eyedropper to pick the red of the home.](images/eyedropper-home.gif){:width="450px"}
-
-```blocks3
-when I receive [search for home v]
-switch costume to (move1 v)
-repeat until <touching color [#b4463e]?>
-if <key (right arrow v) pressed?> then
-change x by (15)
-end
-end
-```
 
 ## Now run your code
 

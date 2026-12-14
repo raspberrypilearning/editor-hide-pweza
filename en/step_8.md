@@ -1,12 +1,14 @@
 ## Fade on the rocks
 
-Real octopuses can change colour to match the things around them.
+Make Pweza fade when Pweza stays on a purple rock.
 
-This is called camouflage.
+> [!INFO]
+>
+> Real octopuses can change colour to match the things around them.
+>
+> This is called camouflage.
 
 The starter project has a `camouflage`{:class="block3variables"} variable ready to use.
-
-Make Pweza fade when Pweza stays on a purple rock.
 
 You're still working on the **pweza sprite**.
 
@@ -47,16 +49,9 @@ end
 
 ## Step 2
 
-Check whether Pweza is on a rock.
+Add a `touching color`{:class="block3sensing"} block, then use the colour picker to check whether Pweza is touching a rock.
 
-Click on the colour, then use the eyedropper to pick the purple of a rock.
-
-![Using the eyedropper to pick the purple of a rock.](images/eyedropper-rock.gif){:width="450px"}
-
-```blocks3
-if <touching color [#8e6aa6]?> then
-end
-```
+![Using the colour picker to pick the purple of a rock.](images/eyedropper-rock.gif){:width="450px"}
 
 ## Step 3
 
