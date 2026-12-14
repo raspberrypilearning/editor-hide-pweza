@@ -1,45 +1,41 @@
-## What you will make
-OR
-## What you will do - change meta if you use this
+## Meet Pweza
 
-A brief description - one or two sentences. 
+Pweza the octopus needs a new home.
 
---- print-only ---
+The starter project is open beside these instructions, with the pweza and boat sprites and three backdrops ready to use.
 
-![ALT TEXT](images/IMAGE.png)
+## Step 1
 
---- /print-only ---
+Click on the **pweza sprite**.
 
---- no-print ---
+![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
-[Editor embed](https://editor.raspberrypi.org/en/embed/viewer/project-slug)
+## Step 2
 
---- /no-print ---
+Move Pweza to the bottom left of the stage when the **Green Flag** is clicked.
 
---- no-print ---
+```blocks3
++when green flag clicked
++go to x: (-200) y: (-135)
+```
 
-Video embed
+## Step 3
 
-<video width="640" height="360" controls>
-<source src="images/videoname.mp4" type="video/mp4">
-</video>
+Make Pweza say two things, one after the other.
 
-Youtube embed 
-<html>
-<div style="position: relative; overflow: hidden; padding-top: 56.25%;">
-<iframe style="position: absolute; top: 0; left: 0; right: 0; width: 100%; height: 100%; border: none;" src="https://www.youtube.com/embed/XXXXXXXXX?rel=0&cc_load_policy=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share">
-</iframe>
-</div><br>
-</html>
+```blocks3
+when green flag clicked
+go to x: (-200) y: (-135)
++say [My home is full of rubbish!] for (2) seconds
++say [Help me find a new home.] for (2) seconds
+```
 
-Scratch embed
-<div class="scratch-preview">
- <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/XXXXXXXXX/?autostart=false" frameborder="0"></iframe>
-</div>
+> [!TIP]
+>
+> Write your own words in the `say`{:class="block3looks"} blocks.
 
---- /no-print ---
+## Now run your code
 
-### You will need:
-- a
-- b
-- c
+Click the **Green Flag** and check that Pweza says both lines.
+
+![Pweza says My home is full of rubbish! then Help me find a new home.](images/step_1.gif){:width="450px"}

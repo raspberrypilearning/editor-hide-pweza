@@ -1,15 +1,34 @@
-title: Project title in sentence case
+title: Hide Pweza
 hero_image: images/banner.png
-description: A short description of the project
+description: Help Pweza the octopus hide from a boat and find a new home
 listed: false
-landing: false
+landing: true
 pdf: false
 steps:
-  - title: What you will make
-  - title: Step title
+  - title: Meet Pweza
     completion:
-      - engaged      
-  - title: Challenge
+      - engaged
+  - title: Go to the reef
+  - title: Start in the old home
+  - title: Move the boat
+  - title: Swim to the right
+  - title: Swim to the left
+  - title: Animate the swim
+  - title: Add a swimming sound
+  - title: Find the new home
+  - title: Move in
+  - title: Add a home sound
+  - title: Hide the boat
+  - title: Spotted by the boat
+  - title: Back to the start
+  - title: Add a spotted sound
+  - title: Fade on the rocks
+  - title: Show Pweza again
+  - title: Stay a little visible
+  - title: Hide from the boat
+    completion:
+      - internal
+  - title: Challenges
     challenge: true
     completion:
       - external
