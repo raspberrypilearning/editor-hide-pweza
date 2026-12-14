@@ -1,24 +1,63 @@
-## Start in the old home
+## Go to the reef
 
-The **reef** backdrop stays on the stage when you run the project again.
+The search for a new home starts on the reef.
 
 ## Step 1
 
-Click on the **Stage**.
+Click on the **pweza sprite**.
 
-![stage](images/stage-sprite.png){:width="100px"}
+![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
 ## Step 2
 
-Switch to the **old home** backdrop when the **Green Flag** is clicked.
+Switch to the **reef** backdrop when Pweza finishes talking.
 
 ```blocks3
-+when green flag clicked
-+switch backdrop to (old home v)
+when green flag clicked
+go to x: (-189) y: (-116)
+switch costume to (sad v)
+say [My home is full of rubbish!] for (2) seconds
+say [Help me find a new home.] for (2) seconds
++switch backdrop to (reef v)
+```
+
+## Step 3
+
+Add a `broadcast`{:class="block3events"} block with a new message called `search for home`{:class="block3events"}.
+
+```blocks3
+when green flag clicked
+go to x: (-189) y: (-116)
+switch costume to (sad v)
+say [My home is full of rubbish!] for (2) seconds
+say [Help me find a new home.] for (2) seconds
+switch backdrop to (reef v)
++broadcast (search for home v)
+```
+
+> [!TIP]
+>
+> Click the drop-down and choose **New message**.
+>
+> ![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
+
+## Step 4
+
+Make Pweza say one more thing.
+
+```blocks3
+when green flag clicked
+go to x: (-189) y: (-116)
+switch costume to (sad v)
+say [My home is full of rubbish!] for (2) seconds
+say [Help me find a new home.] for (2) seconds
+switch backdrop to (reef v)
+broadcast (search for home v)
++say [Hide from the boat!] for (2) seconds
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and check that the old home shows while Pweza talks, then the reef.
+Click the **Green Flag** and check that the backdrop changes to the **reef** and Pweza says Hide from the boat!
 
-![The old home shows while Pweza talks, then the reef.](images/step_3.gif){:width="450px"}
+![The backdrop changes to the reef and Pweza says Hide from the boat!](images/step_3.gif){:width="450px"}

@@ -1,6 +1,6 @@
-## Move in
+## Find the new home
 
-Pweza moves into the new home.
+The search ends when Pweza reaches the right side of the stage.
 
 You're still working on the **pweza sprite**.
 
@@ -8,26 +8,69 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Move Pweza to the middle of the stage when the backdrop switches to **new home**.
+Stop the loop when Pweza's `x position`{:class="block3motion"} is greater than `180`.
 
 ```blocks3
-+when backdrop switches to [new home v]
-+go to x: (0) y: (-140)
+when I receive [search for home v]
+switch costume to (move1 v)
+repeat until <(x position) > (180)>
+if <key (right arrow v) pressed?> then
+start sound (Plunge v)
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+if <key (left arrow v) pressed?> then
+start sound (Plunge v)
+change x by (-15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+end
 ```
 
 ## Step 2
 
-Switch to the move1 costume, then make Pweza say something.
+Switch to the **new home** backdrop after the loop.
 
 ```blocks3
-when backdrop switches to [new home v]
-go to x: (0) y: (-140)
-+switch costume to (move1 v)
-+say [My new home!]
+when I receive [search for home v]
+switch costume to (move1 v)
+repeat until <(x position) > (180)>
+if <key (right arrow v) pressed?> then
+start sound (Plunge v)
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+if <key (left arrow v) pressed?> then
+start sound (Plunge v)
+change x by (-15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+end
++switch backdrop to (new home v)
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza to the right side of the stage to check that Pweza moves into the new home and says My new home!
+Click the **Green Flag** and move Pweza to the right side of the stage to check that the backdrop changes to the **new home**.
 
-![Pweza moves into the new home and says My new home!](images/step_10.gif){:width="450px"}
+![The backdrop changes to the new home.](images/step_10.gif){:width="450px"}

@@ -1,61 +1,43 @@
-## Go to the reef
+## Meet Pweza
 
-The search for a new home starts on the reef.
-
-You're still working on the **pweza sprite**.
-
-![pweza sprite](images/pweza-sprite.png){:width="100px"}
+Pweza the octopus needs a new home.
 
 ## Step 1
 
-Switch to the **reef** backdrop when Pweza finishes talking.
+Click on the **pweza sprite**.
 
-```blocks3
-when green flag clicked
-go to x: (-189) y: (-116)
-switch costume to (sad v)
-say [My home is full of rubbish!] for (2) seconds
-say [Help me find a new home.] for (2) seconds
-+switch backdrop to (reef v)
-```
+![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
 ## Step 2
 
-Add a `broadcast`{:class="block3events"} block with a new message called `search for home`{:class="block3events"}.
+Pweza already moves to the bottom left of the stage when the **Green Flag** is clicked.
+
+Switch to the sad costume, so Pweza looks sad in the old home.
+
+```blocks3
+when green flag clicked
+go to x: (-189) y: (-116)
++switch costume to (sad v)
+```
+
+## Step 3
+
+Make Pweza introduce the game.
 
 ```blocks3
 when green flag clicked
 go to x: (-189) y: (-116)
 switch costume to (sad v)
-say [My home is full of rubbish!] for (2) seconds
-say [Help me find a new home.] for (2) seconds
-switch backdrop to (reef v)
-+broadcast (search for home v)
++say [My home is full of rubbish!] for (2) seconds
++say [Help me find a new home.] for (2) seconds
 ```
 
 > [!TIP]
 >
-> Click the drop-down and choose **New message**.
->
-> ![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
-
-## Step 3
-
-Make Pweza say one more thing.
-
-```blocks3
-when green flag clicked
-go to x: (-189) y: (-116)
-switch costume to (sad v)
-say [My home is full of rubbish!] for (2) seconds
-say [Help me find a new home.] for (2) seconds
-switch backdrop to (reef v)
-broadcast (search for home v)
-+say [Hide from the boat!] for (2) seconds
-```
+> Write your own words in the `say`{:class="block3looks"} blocks.
 
 ## Now run your code
 
-Click the **Green Flag** and check that the backdrop changes to the **reef** and Pweza says Hide from the boat!
+Click the **Green Flag** and check that Pweza switches to the sad costume and says both lines.
 
-![The backdrop changes to the reef and Pweza says Hide from the boat!](images/step_2.gif){:width="450px"}
+![Pweza says My home is full of rubbish! in the old home.](images/step2.png){:width="450px"}

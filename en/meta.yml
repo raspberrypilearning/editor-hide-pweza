@@ -5,9 +5,10 @@ listed: false
 landing: true
 pdf: false
 steps:
-  - title: Meet Pweza
+  - title: Draw rubbish in the old home
     completion:
       - engaged
+  - title: Meet Pweza
   - title: Go to the reef
   - title: Start in the old home
   - title: Move the boat
@@ -26,7 +27,6 @@ steps:
   - title: Show Pweza again
   - title: Stay a little visible
   - title: Hide from the boat
-  - title: Decorate the old home
   - title: Decorate the reef
   - title: Decorate the new home
     completion:

@@ -1,45 +1,29 @@
-## Meet Pweza
+## Draw rubbish in the old home
 
-Pweza the octopus needs a new home.
+Pweza's old home is full of rubbish.
 
 The starter project is open beside these instructions, with the pweza and boat sprites and three backdrops ready to use.
 
 ## Step 1
 
-Click on the **pweza sprite**.
+Click on the **Stage**.
 
-![pweza sprite](images/pweza-sprite.png){:width="100px"}
+![The Stage with the old home backdrop.](images/step2-stage.png){:width="100px"}
 
 ## Step 2
 
-Pweza already moves to the bottom left of the stage when the **Green Flag** is clicked.
+Open the **Backdrops** tab.
 
-Switch to the sad costume, so Pweza looks sad in the old home.
-
-```blocks3
-when green flag clicked
-go to x: (-189) y: (-116)
-+switch costume to (sad v)
-```
+![The Backdrops tab in Scratch.](images/backdrops-tab.png){:width="450px"}
 
 ## Step 3
 
-Make Pweza introduce the game.
+Paint rubbish on the sea floor of the old home.
 
-```blocks3
-when green flag clicked
-go to x: (-189) y: (-116)
-switch costume to (sad v)
-+say [My home is full of rubbish!] for (2) seconds
-+say [Help me find a new home.] for (2) seconds
-```
+![An old home with rubbish on the sea floor.](images/step_1.png){:width="450px"}
 
 > [!TIP]
 >
-> Write your own words in the `say`{:class="block3looks"} blocks.
+> Use the shape tools to draw things like bottles, cans and tyres.
 
-## Now run your code
-
-Click the **Green Flag** and check that Pweza switches to the sad costume and says both lines.
-
-![Pweza says My home is full of rubbish! then Help me find a new home.](images/step_1.gif){:width="450px"}
+**Test:** Check that your rubbish shows on the stage.

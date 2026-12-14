@@ -1,6 +1,8 @@
-## Add a swimming sound
+## Animate the swim
 
-A sound plays each time Pweza moves.
+Pweza has three costumes for swimming.
+
+Switch between them each time Pweza moves.
 
 You're still working on the **pweza sprite**.
 
@@ -8,29 +10,47 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Open the **Sounds** tab.
-
-![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
-
-## Step 2
-
-Click **Choose a Sound**, then pick a sound you like.
-
-![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
-
-## Step 3
-
-Open the **Code** tab.
-
-![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
-
-## Step 4
-
-Play your sound when Pweza moves right.
+Switch to the move2 costume and wait a short time after Pweza moves right.
 
 ```blocks3
 if <key (right arrow v) pressed?> then
-+start sound (Plunge v)
+change x by (15)
++switch costume to (move2 v)
++wait (0.1) seconds
+end
+```
+
+## Step 2
+
+Add the move3 costume, then move2 again, each with a short wait.
+
+```blocks3
+if <key (right arrow v) pressed?> then
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
++switch costume to (move3 v)
++wait (0.1) seconds
++switch costume to (move2 v)
++wait (0.1) seconds
+end
+```
+
+> [!TIP]
+>
+> Try your own order of costumes, or draw a new costume in the **Costumes** tab.
+
+## Step 3
+
+Right-click the first `switch costume`{:class="block3looks"} block and choose **duplicate**.
+
+Drop the copy at the bottom of the **left arrow** `if then`{:class="block3control"} block.
+
+```blocks3
+when I receive [search for home v]
+switch costume to (move1 v)
+repeat until <>
+if <key (right arrow v) pressed?> then
 change x by (15)
 switch costume to (move2 v)
 wait (0.1) seconds
@@ -39,25 +59,24 @@ wait (0.1) seconds
 switch costume to (move2 v)
 wait (0.1) seconds
 end
-```
-
-## Step 5
-
-Play it when Pweza moves left as well.
-
-```blocks3
 if <key (left arrow v) pressed?> then
-+start sound (Plunge v)
 change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
++switch costume to (move2 v)
++wait (0.1) seconds
++switch costume to (move3 v)
++wait (0.1) seconds
++switch costume to (move2 v)
++wait (0.1) seconds
+end
 end
 ```
 
+> [!TIP]
+>
+> **Duplicate** copies the block you click and every block below it.
+
 ## Now run your code
 
-Click the **Green Flag** and press the arrow keys to check that your sound plays as Pweza moves.
+Click the **Green Flag** and press the arrow keys to check that Pweza's costume changes as Pweza moves.
+
+![Pweza's costume changes as Pweza moves.](images/step_8.gif){:width="450px"}

@@ -1,52 +1,24 @@
-## Move the boat
+## Start in the old home
 
-A boat moves across the top of the reef while Pweza looks for a home.
+The **reef** backdrop stays on the stage when you run the project again.
 
 ## Step 1
 
-Click on the **boat sprite**.
+Click on the **Stage**.
 
-![boat sprite](images/boat-sprite.png){:width="100px"}
+![stage](images/stage-sprite.png){:width="100px"}
 
 ## Step 2
 
-Hide the boat when the **Green Flag** is clicked.
+Switch to the **old home** backdrop when the **Green Flag** is clicked.
 
 ```blocks3
 +when green flag clicked
-+hide
++switch backdrop to (old home v)
 ```
-
-## Step 3
-
-Show the boat at the top right of the stage when it receives `search for home`{:class="block3events"}.
-
-```blocks3
-+when I receive [search for home v]
-+go to x: (260) y: (170)
-+show
-```
-
-## Step 4
-
-Make the boat glide to the left, then back to the right, forever.
-
-```blocks3
-when I receive [search for home v]
-go to x: (260) y: (170)
-show
-+forever
-glide (pick random (10) to (14)) secs to x: (-280) y: (170)
-glide (pick random (10) to (14)) secs to x: (280) y: (170)
-+end
-```
-
-> [!TIP]
->
-> The `pick random`{:class="block3operators"} block makes each trip across the stage take a different time.
 
 ## Now run your code
 
-Click the **Green Flag** and check that the boat shows when the backdrop changes to the **reef**, then glides across the top of the stage and back.
+Click the **Green Flag** and check that the old home shows while Pweza talks, then the reef.
 
-![The boat glides across the top of the reef.](images/step_4.gif){:width="450px"}
+![The old home shows while Pweza talks, then the reef.](images/step_4.gif){:width="450px"}

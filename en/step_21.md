@@ -1,16 +1,26 @@
 ## Decorate the reef
 
-Add your own ideas to the reef.
+The reef in the starter is simple.
 
-You're still working on the **Stage**.
-
-![stage](images/stage-sprite.png){:width="100px"}
+Paint it to make the game your own.
 
 ## Step 1
 
-Click on the **reef** backdrop.
+Click on the **Stage**.
+
+![stage](images/stage-sprite.png){:width="100px"}
 
 ## Step 2
+
+Open the **Backdrops** tab.
+
+![The Backdrops tab in Scratch.](images/backdrops-tab.png){:width="450px"}
+
+## Step 3
+
+Click on the **reef** backdrop.
+
+## Step 4
 
 Paint the reef, for example with seaweed, shells and fish.
 
