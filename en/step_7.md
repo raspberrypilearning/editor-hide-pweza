@@ -1,81 +1,68 @@
-## Animate the swim
+## Swim to the right
 
-Pweza has three costumes for swimming.
-
-Switch between them each time Pweza moves.
-
-You're still working on the **pweza sprite**.
-
-![pweza sprite](images/pweza-sprite.png){:width="100px"}
+The player uses the arrow keys to move Pweza across the reef.
 
 ## Step 1
 
-Switch to the move2 costume and wait a short time after Pweza moves right.
+Click on the **pweza sprite**.
 
-```blocks3
-if <key (right arrow v) pressed?> then
-change x by (15)
-+switch costume to (move2 v)
-+wait (0.1) seconds
-end
-```
+![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
 ## Step 2
 
-Add the move3 costume, then move2 again, each with a short wait.
+Start a loop when Pweza receives `search for home`{:class="block3events"}.
 
 ```blocks3
-if <key (right arrow v) pressed?> then
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-+switch costume to (move3 v)
-+wait (0.1) seconds
-+switch costume to (move2 v)
-+wait (0.1) seconds
-end
++when I receive [search for home v]
++repeat until <>
++end
 ```
 
 > [!TIP]
 >
-> Try your own order of costumes, or draw a new costume in the **Costumes** tab.
+> Leave the gap in the `repeat until`{:class="block3control"} block empty.
+>
+> The loop keeps repeating while the gap is empty.
 
 ## Step 3
 
-Right-click the first `switch costume`{:class="block3looks"} block and choose **duplicate**.
+Add an empty `if then`{:class="block3control"} block inside the loop.
 
-Drop the copy at the bottom of the **left arrow** `if then`{:class="block3control"} block.
+```blocks3
+when I receive [search for home v]
+repeat until <>
++if <> then
++end
+end
+```
+
+## Step 4
+
+Check whether the **right arrow** key is pressed.
 
 ```blocks3
 when I receive [search for home v]
 repeat until <>
 if <key (right arrow v) pressed?> then
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <key (left arrow v) pressed?> then
-change x by (-15)
-+switch costume to (move2 v)
-+wait (0.1) seconds
-+switch costume to (move3 v)
-+wait (0.1) seconds
-+switch costume to (move2 v)
-+wait (0.1) seconds
 end
 end
 ```
 
-> [!TIP]
->
-> **Duplicate** copies the block you click and every block below it.
+## Step 5
+
+Move Pweza `15` steps to the right.
+
+```blocks3
+when I receive [search for home v]
+repeat until <>
+if <key (right arrow v) pressed?> then
++change x by (15)
+end
+end
+```
 
 ## Now run your code
 
-Click the **Green Flag** and press the arrow keys to check that Pweza's costume changes as Pweza moves.
+Click the **Green Flag** and press the **right arrow** key to check that Pweza moves to the right.
 
-![Pweza's costume changes as Pweza moves.](images/step_7.gif){:width="450px"}
+![Pweza moves to the right across the reef.](images/step_7.gif){:width="450px"}

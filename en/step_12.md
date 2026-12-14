@@ -1,24 +1,76 @@
-## Hide the boat
+## Find the new home
 
-The boat is not needed in the new home.
+The search ends when Pweza reaches the right side of the stage.
 
 ## Step 1
 
-Click on the **boat sprite**.
+Click on the **pweza sprite**.
 
-![boat sprite](images/boat-sprite.png){:width="100px"}
+![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
 ## Step 2
 
-Hide the boat when the backdrop switches to **new home**.
+Stop the loop when Pweza's `x position`{:class="block3motion"} is greater than `180`.
 
 ```blocks3
-+when backdrop switches to [new home v]
-+hide
+when I receive [search for home v]
+repeat until <(x position) > (180)>
+if <key (right arrow v) pressed?> then
+start sound (Plunge v)
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+if <key (left arrow v) pressed?> then
+start sound (Plunge v)
+change x by (-15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+end
+```
+
+## Step 3
+
+Switch to the **new home** backdrop after the loop.
+
+```blocks3
+when I receive [search for home v]
+repeat until <(x position) > (180)>
+if <key (right arrow v) pressed?> then
+start sound (Plunge v)
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+if <key (left arrow v) pressed?> then
+start sound (Plunge v)
+change x by (-15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+end
++switch backdrop to (new home v)
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza to the right side of the stage to check that the boat disappears.
+Click the **Green Flag** and move Pweza to the right side of the stage to check that the backdrop changes to the **new home**.
 
-![The boat disappears when Pweza reaches the new home.](images/step_12.gif){:width="450px"}
+![The backdrop changes to the new home.](images/step_12.gif){:width="450px"}

@@ -2,7 +2,7 @@
 
 Pweza the octopus needs a new home.
 
-The starter project is open beside these instructions, with the pweza and boat sprites and three backdrops ready to use.
+The starter project is open beside these instructions, with the pweza and boat sprites ready to use.
 
 ## Step 1
 

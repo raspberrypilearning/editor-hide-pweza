@@ -1,58 +1,39 @@
-## Go to the reef
+## Paint the old home
 
-The search for a new home starts on the reef.
+Pweza's old home is full of rubbish.
 
-You're still working on the **pweza sprite**.
-
-![pweza sprite](images/pweza-sprite.png){:width="100px"}
+Paint it as a backdrop.
 
 ## Step 1
 
-Switch to the **reef** backdrop when Pweza finishes talking.
+Click on the **Stage**.
 
-```blocks3
-when green flag clicked
-go to x: (-200) y: (-135)
-say [My home is full of rubbish!] for (2) seconds
-say [Help me find a new home.] for (2) seconds
-+switch backdrop to (reef v)
-```
+![stage](images/stage-sprite.png){:width="100px"}
 
 ## Step 2
 
-Add a `broadcast`{:class="block3events"} block with a new message called `search for home`{:class="block3events"}.
+Open the **Backdrops** tab.
 
-```blocks3
-when green flag clicked
-go to x: (-200) y: (-135)
-say [My home is full of rubbish!] for (2) seconds
-say [Help me find a new home.] for (2) seconds
-switch backdrop to (reef v)
-+broadcast (search for home v)
-```
-
-> [!TIP]
->
-> Click the drop-down and choose **New message**.
->
-> ![The broadcast drop-down with New message.](images/new-message.png){:width="450px"}
+![The Backdrops tab in Scratch.](images/backdrops-tab.png){:width="450px"}
 
 ## Step 3
 
-Make Pweza say one more thing.
+Hover over **Choose a Backdrop**, then click **Paint**.
 
-```blocks3
-when green flag clicked
-go to x: (-200) y: (-135)
-say [My home is full of rubbish!] for (2) seconds
-say [Help me find a new home.] for (2) seconds
-switch backdrop to (reef v)
-broadcast (search for home v)
-+say [Hide from the boat!] for (2) seconds
-```
+![The Choose a Backdrop menu with the Paint button.](images/backdrop-paint.png){:width="250px"}
 
-## Now run your code
+## Step 4
 
-Click the **Green Flag** and check that the backdrop changes to the **reef** and Pweza says Hide from the boat!
+Name the backdrop **old home**.
 
-![The backdrop changes to the reef and Pweza says Hide from the boat!](images/step_2.gif){:width="450px"}
+![The backdrop name box with old home typed in.](images/backdrop-name.png){:width="250px"}
+
+## Step 5
+
+Paint Pweza's old home, with rubbish on the sea floor.
+
+Leave space at the bottom left for Pweza.
+
+![An old home with rubbish on the sea floor.](images/step_2.png){:width="450px"}
+
+**Test:** Check that your old home shows on the stage.

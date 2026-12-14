@@ -1,6 +1,6 @@
-## Add a swimming sound
+## Swim to the left
 
-A sound plays each time Pweza moves.
+The **left arrow** key works the same way, in the other direction.
 
 You're still working on the **pweza sprite**.
 
@@ -8,56 +8,42 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Open the **Sounds** tab.
+Right-click the `if then`{:class="block3control"} block and choose **duplicate**.
 
-![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
+Drop the copy below the first `if then`{:class="block3control"} block, inside the loop.
 
-## Step 2
-
-Click **Choose a Sound**, then pick a sound you like.
-
-![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
-
-## Step 3
-
-Open the **Code** tab.
-
-![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
-
-## Step 4
-
-Play your sound when Pweza moves right.
+![Duplicating the if then block.](images/duplicate-if.gif){:width="450px"}
 
 ```blocks3
+when I receive [search for home v]
+repeat until <>
 if <key (right arrow v) pressed?> then
-+start sound (Plunge v)
 change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
+end
++if <key (right arrow v) pressed?> then
+change x by (15)
++end
 end
 ```
 
-## Step 5
+## Step 2
 
-Play it when Pweza moves left as well.
+Change the copy to the **left arrow** key and `-15`.
 
 ```blocks3
+when I receive [search for home v]
+repeat until <>
+if <key (right arrow v) pressed?> then
+change x by (15)
+end
 if <key (left arrow v) pressed?> then
-+start sound (Plunge v)
 change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
+end
 end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and press the arrow keys to check that your sound plays as Pweza moves.
+Click the **Green Flag** and press the arrow keys to check that Pweza moves left and right.
+
+![Pweza moves left and right.](images/step_8.gif){:width="450px"}

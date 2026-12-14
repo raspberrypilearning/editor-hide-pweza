@@ -1,6 +1,6 @@
-## Back to the start
+## Add a home sound
 
-Pweza goes back to the start after being spotted.
+A sound plays when Pweza finds the new home.
 
 You're still working on the **pweza sprite**.
 
@@ -8,24 +8,28 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Start the search again with a `broadcast`{:class="block3events"} block set to `search for home`{:class="block3events"}.
+Open the **Sounds** tab.
 
-```blocks3
-if <touching (boat v)?> then
-switch costume to (surprise v)
-say [Oh no, spotted!] for (3) seconds
-+broadcast (search for home v)
-end
-```
+![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
 
 ## Step 2
 
-Move Pweza to the start, with the move1 costume, at the top of the script.
+Click **Choose a Sound**, then pick a sound you like.
+
+![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
+
+## Step 3
+
+Open the **Code** tab.
+
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
+
+## Step 4
+
+Play your sound just before the backdrop switches.
 
 ```blocks3
 when I receive [search for home v]
-+go to x: (-200) y: (-135)
-+switch costume to (move1 v)
 repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
 start sound (Plunge v)
@@ -47,18 +51,11 @@ wait (0.1) seconds
 switch costume to (move2 v)
 wait (0.1) seconds
 end
-if <touching (boat v)?> then
-switch costume to (surprise v)
-say [Oh no, spotted!] for (3) seconds
-broadcast (search for home v)
 end
-end
-start sound (Collect v)
++start sound (Collect v)
 switch backdrop to (new home v)
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza under the boat's light to check that Pweza goes back to the start.
-
-![Pweza goes back to the start after being spotted.](images/step_14.gif){:width="450px"}
+Click the **Green Flag** and move Pweza to the right side of the stage to check that your sound plays.

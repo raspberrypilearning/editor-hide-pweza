@@ -1,27 +1,96 @@
-## Challenges
+## Show Pweza again
 
-Make the game your own.
+Pweza stays faded after moving off the rock.
 
-## More hiding places
+You're still working on the **pweza sprite**.
 
-Paint more purple rocks on the reef backdrop.
+![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
-Use the same purple, so Pweza can hide on them too.
+## Step 1
 
-## Two boats
+Set `camouflage`{:class="block3variables"} to `0` when Pweza moves right.
 
-Duplicate the boat and give it different glide times.
+```blocks3
+if <key (right arrow v) pressed?> then
++set [camouflage v] to (0)
+start sound (Plunge v)
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+```
 
-The two boats cross the reef at different speeds, so the player has to watch both.
+## Step 2
 
-## Harder to hide
+Make the same change when Pweza moves left.
 
-Make the camouflage change more slowly, so Pweza has to stay still for longer.
+```blocks3
+if <key (left arrow v) pressed?> then
++set [camouflage v] to (0)
+start sound (Plunge v)
+change x by (-15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+```
 
-## Count the times spotted
+## Step 3
 
-Make a variable that counts how many times the boat spots Pweza.
+Set `camouflage`{:class="block3variables"} to `0` at the start of the script too, so Pweza starts each search fully visible.
 
-## A home of your own
+```blocks3
+when I receive [search for home v]
+go to x: (-200) y: (-135)
+switch costume to (move1 v)
++set [camouflage v] to (0)
+repeat until <(x position) > (180)>
+if <key (right arrow v) pressed?> then
+set [camouflage v] to (0)
+start sound (Plunge v)
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+if <key (left arrow v) pressed?> then
+set [camouflage v] to (0)
+start sound (Plunge v)
+change x by (-15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
+end
+if <touching color [#8e6aa6]?> then
+change [camouflage v] by (2)
+end
+set [ghost v] effect to (camouflage)
+if <touching (boat v)?> then
+start sound (Disconnect v)
+switch costume to (surprise v)
+say [Oh no, spotted!] for (3) seconds
+broadcast (search for home v)
+end
+end
+start sound (Collect v)
+switch backdrop to (new home v)
+```
 
-Paint your own new home backdrop for Pweza.
+## Now run your code
+
+Click the **Green Flag** and stay on a rock until Pweza fades, then press an arrow key to check that Pweza shows again.
+
+![Pweza fades on a rock, then shows again when moving.](images/step_20.gif){:width="450px"}

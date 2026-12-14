@@ -1,24 +1,31 @@
-## Start in the old home
+## Paint the reef
 
-The **reef** backdrop stays on the stage when you run the project again.
+The reef has purple rocks for Pweza to hide on.
 
-## Step 1
-
-Click on the **Stage**.
+You're still working on the **Stage**.
 
 ![stage](images/stage-sprite.png){:width="100px"}
 
+## Step 1
+
+Hover over **Choose a Backdrop**, then click **Paint**.
+
+![The Choose a Backdrop menu with the Paint button.](images/backdrop-paint.png){:width="250px"}
+
 ## Step 2
 
-Switch to the **old home** backdrop when the **Green Flag** is clicked.
+Name the backdrop **reef**.
 
-```blocks3
-+when green flag clicked
-+switch backdrop to (old home v)
-```
+## Step 3
 
-## Now run your code
+Paint the reef, with purple rocks along the sea floor.
 
-Click the **Green Flag** and check that the old home shows while Pweza talks, then the reef.
+![A reef with purple rocks and seaweed.](images/step_3.png){:width="450px"}
 
-![The old home shows while Pweza talks, then the reef.](images/step_3.gif){:width="450px"}
+> [!TIP]
+>
+> Use the same purple for every rock.
+>
+> Pweza can hide on any rock that is this purple.
+
+**Test:** Check that your reef shows on the stage.

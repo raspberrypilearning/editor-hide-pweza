@@ -1,6 +1,8 @@
-## Find the new home
+## Animate the swim
 
-The search ends when Pweza reaches the right side of the stage.
+Pweza has three costumes for swimming.
+
+Switch between them each time Pweza moves.
 
 You're still working on the **pweza sprite**.
 
@@ -8,43 +10,46 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Stop the loop when Pweza's `x position`{:class="block3motion"} is greater than `180`.
+Switch to the move2 costume and wait a short time after Pweza moves right.
 
 ```blocks3
-when I receive [search for home v]
-repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
-start sound (Plunge v)
 change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <key (left arrow v) pressed?> then
-start sound (Plunge v)
-change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
++switch costume to (move2 v)
++wait (0.1) seconds
 end
 ```
 
 ## Step 2
 
-Switch to the **new home** backdrop after the loop.
+Add the move3 costume, then move2 again, each with a short wait.
+
+```blocks3
+if <key (right arrow v) pressed?> then
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
++switch costume to (move3 v)
++wait (0.1) seconds
++switch costume to (move2 v)
++wait (0.1) seconds
+end
+```
+
+> [!TIP]
+>
+> Try your own order of costumes, or draw a new costume in the **Costumes** tab.
+
+## Step 3
+
+Right-click the first `switch costume`{:class="block3looks"} block and choose **duplicate**.
+
+Drop the copy at the bottom of the **left arrow** `if then`{:class="block3control"} block.
 
 ```blocks3
 when I receive [search for home v]
-repeat until <(x position) > (180)>
+repeat until <>
 if <key (right arrow v) pressed?> then
-start sound (Plunge v)
 change x by (15)
 switch costume to (move2 v)
 wait (0.1) seconds
@@ -54,21 +59,23 @@ switch costume to (move2 v)
 wait (0.1) seconds
 end
 if <key (left arrow v) pressed?> then
-start sound (Plunge v)
 change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
++switch costume to (move2 v)
++wait (0.1) seconds
++switch costume to (move3 v)
++wait (0.1) seconds
++switch costume to (move2 v)
++wait (0.1) seconds
 end
 end
-+switch backdrop to (new home v)
 ```
+
+> [!TIP]
+>
+> **Duplicate** copies the block you click and every block below it.
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza to the right side of the stage to check that the backdrop changes to the **new home**.
+Click the **Green Flag** and press the arrow keys to check that Pweza's costume changes as Pweza moves.
 
-![The backdrop changes to the new home.](images/step_9.gif){:width="450px"}
+![Pweza's costume changes as Pweza moves.](images/step_9.gif){:width="450px"}
