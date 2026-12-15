@@ -1,6 +1,6 @@
-## Stay a little visible
+## Show Pweza again
 
-Stop the fading before Pweza disappears.
+Pweza stays faded after moving off the rock.
 
 You're still working on the **pweza sprite**.
 
@@ -8,26 +8,42 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Use an `and`{:class="block3operators"} block, so the rock check can check two things.
+Make Pweza show again when Pweza moves right.
 
 ```blocks3
-if <<touching color [#8e6aa6]?> and <>> then
-change [camouflage v] by (2)
+if <key (right arrow v) pressed?> then
++set [camouflage v] to (0)
+start sound (Plunge v)
+change x by (15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
 end
 ```
 
 ## Step 2
 
-Only fade while the camouflage is less than `70`.
+Make the same change when Pweza moves left.
 
 ```blocks3
-if <<touching color [#8e6aa6]?> and <(camouflage) < (70)>> then
-change [camouflage v] by (2)
+if <key (left arrow v) pressed?> then
++set [camouflage v] to (0)
+start sound (Plunge v)
+change x by (-15)
+switch costume to (move2 v)
+wait (0.1) seconds
+switch costume to (move3 v)
+wait (0.1) seconds
+switch costume to (move2 v)
+wait (0.1) seconds
 end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and stay on a rock to check that Pweza fades but does not disappear.
+Click the **Green Flag** and stay on a rock until Pweza fades, then press an arrow key to check that Pweza shows again.
 
-![Pweza fades on a rock but does not disappear.](images/step_10.gif){:width="450px"}
+![Pweza fades on a rock, then shows again when moving.](images/step_10.gif){:width="450px"}

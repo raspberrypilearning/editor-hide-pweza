@@ -40,6 +40,7 @@ Make Pweza tell the player to hide from the boat, after the search starts.
 when green flag clicked
 go to x: (-189) y: (-116)
 switch costume to (sad v)
+set [camouflage v] to (0)
 say [My home is full of rubbish!] for (2) seconds
 say [Help me find a new home.] for (2) seconds
 switch backdrop to (reef v)

@@ -12,7 +12,6 @@ Take Pweza into the **new home** when the search ends.
 when I receive [search for home v]
 go to x: (-189) y: (-116)
 switch costume to (move1 v)
-set [camouflage v] to (0)
 repeat until <touching color [#b4463e]?>
 if <key (right arrow v) pressed?> then
 set [camouflage v] to (0)
@@ -36,8 +35,10 @@ wait (0.1) seconds
 switch costume to (move2 v)
 wait (0.1) seconds
 end
-if <<touching color [#8e6aa6]?> and <(camouflage) < (70)>> then
+if <touching color [#8e6aa6]?> then
+if <(camouflage) < (70)> then
 change [camouflage v] by (2)
+end
 end
 set [ghost v] effect to (camouflage)
 if <<touching (boat v)?> and <(camouflage) < (70)>> then

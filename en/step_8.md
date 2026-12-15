@@ -49,11 +49,20 @@ end
 
 ## Step 2
 
-Add a `touching color`{:class="block3sensing"} block, then use the colour picker to check whether Pweza is touching a rock.
+Check whether Pweza is touching a colour.
+
+```blocks3
+if <touching color [#ffff00]?> then
+end
+```
+
+## Step 3
+
+Use the colour picker to pick the purple of a rock.
 
 ![Using the colour picker to pick the purple of a rock.](images/eyedropper-rock.gif){:width="450px"}
 
-## Step 3
+## Step 4
 
 Make the camouflage go up while Pweza is on the rock.
 
@@ -63,7 +72,7 @@ if <touching color [#8e6aa6]?> then
 end
 ```
 
-## Step 4
+## Step 5
 
 Make Pweza fade as the camouflage goes up.
 
@@ -100,6 +109,6 @@ end
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza onto a purple rock, then stay still to check that Pweza fades.
+Click the **Green Flag** and move Pweza onto a purple rock, then stay still to check that Pweza fades until Pweza disappears.
 
-![Pweza fades on a purple rock.](images/step_8.gif){:width="450px"}
+![Pweza fades on a purple rock until Pweza disappears.](images/step_8.gif){:width="450px"}
