@@ -52,7 +52,7 @@ end
 Check whether Pweza is touching a colour.
 
 ```blocks3
-if <touching color [#ffff00]?> then
+if <touching color [#8e6aa6]?> then
 end
 ```
 

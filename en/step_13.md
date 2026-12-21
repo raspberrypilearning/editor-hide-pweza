@@ -28,7 +28,6 @@ when I receive [search for home v]
 switch costume to (move1 v)
 repeat until <touching color [#b4463e]?>
 if <key (right arrow v) pressed?> then
-set [camouflage v] to (0)
 start sound (Plunge v)
 change x by (15)
 switch costume to (move2 v)
@@ -39,7 +38,6 @@ switch costume to (move2 v)
 wait (0.1) seconds
 end
 if <key (left arrow v) pressed?> then
-set [camouflage v] to (0)
 start sound (Plunge v)
 change x by (-15)
 switch costume to (move2 v)
@@ -53,6 +51,8 @@ if <touching color [#8e6aa6]?> then
 if <(camouflage) < (70)> then
 change [camouflage v] by (2)
 end
+else
+set [camouflage v] to (0)
 end
 set [ghost v] effect to (camouflage)
 if <touching (boat v)?> then

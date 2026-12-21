@@ -1,4 +1,4 @@
-## Stay a little visible
+## Stop Pweza vanishing
 
 Stop the fading before Pweza disappears.
 
@@ -20,7 +20,7 @@ end
 
 ## Step 2
 
-Only fade while the camouflage is less than `70`.
+Only fade while the camouflage is less than `70`{:class="block3operators"}.
 
 ```blocks3
 if <touching color [#8e6aa6]?> then
@@ -36,9 +36,9 @@ Reset the camouflage when you start the game.
 
 ```blocks3
 when green flag clicked
++set [camouflage v] to (0)
 go to x: (-189) y: (-116)
 switch costume to (sad v)
-+set [camouflage v] to (0)
 say [My home is full of rubbish!] for (2) seconds
 say [Help me find a new home.] for (2) seconds
 switch backdrop to (reef v)

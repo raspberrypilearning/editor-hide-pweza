@@ -1,4 +1,4 @@
-title: Hide Pweza
+title: Hide the octopus
 hero_image: images/banner.png
 description: Help Pweza the octopus hide from a boat and find a new home
 listed: false
@@ -15,7 +15,7 @@ steps:
   - title: Animate the swim
   - title: Add a swimming sound
   - title: Fade on the rocks
-  - title: Stay a little visible
+  - title: Stop Pweza vanishing
   - title: Show Pweza again
   - title: Move the boat
   - title: Spotted by the boat
