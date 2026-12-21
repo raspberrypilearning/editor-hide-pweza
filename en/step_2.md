@@ -1,7 +1,7 @@
 ## Meet Pweza
 
 Introduce Pweza, an octopus who needs a new home.
-  
+   
 ## Step 1
 
 Click on the **pweza sprite**.
