@@ -1,6 +1,6 @@
 ## Add a home sound
 
-A sound plays when Pweza finds the new home.
+Play a sound when Pweza finds the new home.
 
 You're still working on the **pweza sprite**.
 

@@ -19,8 +19,8 @@ steps:
   - title: Show Pweza again
   - title: Move the boat
   - title: Spotted by the boat
-  - title: Back to the start
   - title: Add a spotted sound
+  - title: Back to the start
   - title: Hide from the boat
   - title: Find the new home
   - title: Add a home sound

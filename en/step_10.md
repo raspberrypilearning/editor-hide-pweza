@@ -1,6 +1,6 @@
 ## Show Pweza again
 
-Pweza stays faded after moving off the rock.
+Show Pweza again after Pweza leaves the rock.
 
 You're still working on the **pweza sprite**.
 

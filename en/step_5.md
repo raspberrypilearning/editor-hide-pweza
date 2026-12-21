@@ -1,6 +1,6 @@
 ## Swim left
 
-The player uses the left arrow key to move Pweza back.
+Move Pweza back with the **left arrow** key.
 
 You're still working on the **pweza sprite**.
 
@@ -20,6 +20,7 @@ Make the copy move Pweza left.
 
 ```blocks3
 when I receive [search for home v]
+go to x: (-189) y: (-116)
 switch costume to (move1 v)
 repeat until <touching color [#b4463e]?>
 if <key (right arrow v) pressed?> then

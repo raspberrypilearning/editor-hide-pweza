@@ -1,38 +1,10 @@
 ## Hide from the boat
 
-The boat only spots Pweza when Pweza is not camouflaged.
+Tell the player how to stay safe from the boat.
 
 You're still working on the **pweza sprite**.
 
 ![pweza sprite](images/pweza-sprite.png){:width="100px"}
-
-## Step 1
-
-Use an `and`{:class="block3operators"} block, so the boat check can check two things.
-
-```blocks3
-if <<touching (boat v)?> and <>> then
-start sound (Disconnect v)
-switch costume to (surprise v)
-say [Oh no, spotted!] for (3) seconds
-broadcast (search for home v)
-end
-```
-
-## Step 2
-
-Only spot Pweza while the camouflage is less than `70`{:class="block3operators"}.
-
-```blocks3
-if <<touching (boat v)?> and <(camouflage) < (70)>> then
-start sound (Disconnect v)
-switch costume to (surprise v)
-say [Oh no, spotted!] for (3) seconds
-broadcast (search for home v)
-end
-```
-
-## Step 3
 
 Make Pweza tell the player to hide from the boat, after the search starts.
 

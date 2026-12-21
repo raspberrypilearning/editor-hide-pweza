@@ -1,8 +1,6 @@
 ## Animate the swim
 
-Pweza has three costumes for swimming.
-
-Switch between them each time Pweza moves.
+Switch between Pweza's three swimming costumes each time Pweza moves.
 
 You're still working on the **pweza sprite**.
 
@@ -36,6 +34,7 @@ Drop the copy at the bottom of the **left arrow** `if then`{:class="block3contro
 
 ```blocks3
 when I receive [search for home v]
+go to x: (-189) y: (-116)
 switch costume to (move1 v)
 repeat until <touching color [#b4463e]?>
 if <key (right arrow v) pressed?> then

@@ -1,6 +1,6 @@
 ## Swim right
 
-The player uses the right arrow key to move Pweza across the reef to the home.
+Move Pweza right across the reef with the **right arrow** key.
 
 You're still working on the **pweza sprite**.
 
@@ -8,10 +8,11 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Make Pweza look happy when the search starts.
+Put Pweza at the start and make Pweza look happy when the search starts.
 
 ```blocks3
 +when I receive [search for home v]
++go to x: (-189) y: (-116)
 +switch costume to (move1 v)
 ```
 
@@ -21,6 +22,7 @@ Make Pweza check for a key press.
 
 ```blocks3
 when I receive [search for home v]
+go to x: (-189) y: (-116)
 switch costume to (move1 v)
 +if <> then
 +end
@@ -32,6 +34,7 @@ Check for the **right arrow** key.
 
 ```blocks3
 when I receive [search for home v]
+go to x: (-189) y: (-116)
 switch costume to (move1 v)
 if <key (right arrow v) pressed?> then
 end
@@ -43,6 +46,7 @@ Make Pweza move right when the key is pressed.
 
 ```blocks3
 when I receive [search for home v]
+go to x: (-189) y: (-116)
 switch costume to (move1 v)
 if <key (right arrow v) pressed?> then
 +change x by (15)
@@ -55,6 +59,7 @@ Keep checking the key until Pweza touches a colour.
 
 ```blocks3
 when I receive [search for home v]
+go to x: (-189) y: (-116)
 switch costume to (move1 v)
 +repeat until <touching color [#ffff00]?>
 if <key (right arrow v) pressed?> then

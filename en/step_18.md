@@ -1,6 +1,6 @@
 ## Move in
 
-Pweza moves into the new home.
+Move Pweza into the new home.
 
 You're still working on the **pweza sprite**.
 

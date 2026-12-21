@@ -1,6 +1,6 @@
 ## Go to the reef
 
-The search for a new home starts on the reef.
+Start the search for a new home on the reef.
 
 You're still working on the **pweza sprite**.
 

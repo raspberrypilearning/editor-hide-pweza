@@ -1,6 +1,6 @@
 ## Draw rubbish in the old home
 
-Pweza's old home is full of rubbish.
+Fill Pweza's old home with rubbish.
 
 The starter project is open beside these instructions, with the pweza and boat sprites and three backdrops ready to use.
 

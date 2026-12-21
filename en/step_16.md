@@ -1,6 +1,6 @@
 ## Find the new home
 
-The search ends when Pweza reaches the home on the reef.
+End the search when Pweza reaches the home on the reef.
 
 You're still working on the **pweza sprite**.
 

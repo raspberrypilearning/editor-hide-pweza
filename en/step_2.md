@@ -1,6 +1,6 @@
 ## Meet Pweza
 
-Pweza the octopus needs a new home.
+Introduce Pweza, an octopus who needs a new home.
 
 ## Step 1
 

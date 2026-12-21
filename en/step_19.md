@@ -1,6 +1,6 @@
 ## Hide the boat
 
-The boat is not needed in the new home.
+Remove the boat from the new home.
 
 ## Step 1
 

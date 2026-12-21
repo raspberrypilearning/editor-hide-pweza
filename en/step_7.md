@@ -1,6 +1,6 @@
 ## Add a swimming sound
 
-A sound plays each time Pweza moves.
+Play a sound each time Pweza moves.
 
 You're still working on the **pweza sprite**.
 
