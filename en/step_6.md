@@ -34,9 +34,9 @@ Drop the copy at the bottom of the **left arrow** `if then`{:class="block3contro
 
 ```blocks3
 when I receive [search for home v]
-go to x: (-189) y: (-116)
+go to x: (-189) y: (-140)
 switch costume to (move1 v)
-repeat until <touching color [#b4463e]?>
+forever
 if <key (right arrow v) pressed?> then
 change x by (15)
 switch costume to (move2 v)

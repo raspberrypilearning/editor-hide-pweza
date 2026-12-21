@@ -12,7 +12,7 @@ Take Pweza to the **reef** after Pweza finishes talking.
 
 ```blocks3
 when green flag clicked
-go to x: (-189) y: (-116)
+go to x: (-189) y: (-140)
 switch costume to (sad v)
 say [My home is full of rubbish!] for (2) seconds
 say [Help me find a new home.] for (2) seconds
@@ -25,7 +25,7 @@ Start the search with a new message called `search for home`{:class="block3event
 
 ```blocks3
 when green flag clicked
-go to x: (-189) y: (-116)
+go to x: (-189) y: (-140)
 switch costume to (sad v)
 say [My home is full of rubbish!] for (2) seconds
 say [Help me find a new home.] for (2) seconds

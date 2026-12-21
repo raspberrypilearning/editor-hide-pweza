@@ -1,35 +1,24 @@
-## Decorate the reef
+## Hide the boat
 
-The reef in the starter is simple.
-
-Paint it to make the game your own.
+Remove the boat from the new home.
 
 ## Step 1
 
-Click on the **Stage**.
+Click on the **boat sprite**.
 
-![The Stage with the reef backdrop.](images/stage-step3.png){:width="100px"}
+![boat sprite](images/boat-sprite.png){:width="100px"}
 
 ## Step 2
 
-Open the **Backdrops** tab.
+Make the boat disappear when Pweza moves into the new home.
 
-![The Backdrops tab in Scratch.](images/backdrops-tab.png){:width="450px"}
-
-## Step 3
-
-Click on the **reef** backdrop.
-
-## Step 4
-
-Paint the reef, for example with seaweed, shells and fish.
-
-![A reef with seaweed and a coral home.](images/step_20.png){:width="450px"}
-
-> [!TIP]
->
-> Keep the rocks the same purple, so Pweza can still hide on them.
+```blocks3
++when backdrop switches to [new home v]
++hide
+```
 
 ## Now run your code
 
-Click the **Green Flag** and stay on a purple rock to check that Pweza still fades.
+Click the **Green Flag** and move Pweza to the home on the reef to check that the boat disappears.
+
+![The boat disappears when Pweza reaches the new home.](images/step_20.gif){:width="450px"}

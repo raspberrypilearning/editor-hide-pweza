@@ -39,7 +39,7 @@ Reset the camouflage when you start the game.
 ```blocks3
 when green flag clicked
 +set [camouflage v] to (0)
-go to x: (-189) y: (-116)
+go to x: (-189) y: (-140)
 switch costume to (sad v)
 say [My home is full of rubbish!] for (2) seconds
 say [Help me find a new home.] for (2) seconds

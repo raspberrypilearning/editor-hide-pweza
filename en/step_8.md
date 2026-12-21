@@ -20,9 +20,9 @@ Add a new check below the **left arrow** check, using an `if then else`{:class="
 
 ```blocks3
 when I receive [search for home v]
-go to x: (-189) y: (-116)
+go to x: (-189) y: (-140)
 switch costume to (move1 v)
-repeat until <touching color [#b4463e]?>
+forever
 if <key (right arrow v) pressed?> then
 start sound (Plunge v)
 change x by (15)
@@ -82,9 +82,9 @@ Make Pweza fade as the camouflage goes up.
 
 ```blocks3
 when I receive [search for home v]
-go to x: (-189) y: (-116)
+go to x: (-189) y: (-140)
 switch costume to (move1 v)
-repeat until <touching color [#b4463e]?>
+forever
 if <key (right arrow v) pressed?> then
 start sound (Plunge v)
 change x by (15)

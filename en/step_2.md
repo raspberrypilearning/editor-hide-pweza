@@ -16,7 +16,7 @@ Make Pweza look sad in the old home.
 
 ```blocks3
 when green flag clicked
-go to x: (-189) y: (-116)
+go to x: (-189) y: (-140)
 +switch costume to (sad v)
 ```
 
@@ -26,7 +26,7 @@ Make Pweza introduce the game.
 
 ```blocks3
 when green flag clicked
-go to x: (-189) y: (-116)
+go to x: (-189) y: (-140)
 switch costume to (sad v)
 +say [My home is full of rubbish!] for (2) seconds
 +say [Help me find a new home.] for (2) seconds

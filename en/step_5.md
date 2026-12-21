@@ -20,9 +20,9 @@ Make the copy move Pweza left.
 
 ```blocks3
 when I receive [search for home v]
-go to x: (-189) y: (-116)
+go to x: (-189) y: (-140)
 switch costume to (move1 v)
-repeat until <touching color [#b4463e]?>
+forever
 if <key (right arrow v) pressed?> then
 change x by (15)
 end

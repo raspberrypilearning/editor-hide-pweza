@@ -17,16 +17,17 @@ steps:
   - title: Fade on the rocks
   - title: Stop Pweza vanishing
   - title: Show Pweza again
+  - title: Decorate the reef
   - title: Move the boat
   - title: Spotted by the boat
   - title: Add a spotted sound
   - title: Back to the start
-  - title: Hide from the boat
-  - title: Find the new home
+  - title: Warn the player
+  - title: Reach the new home
   - title: Add a home sound
-  - title: Move in
+  - title: Switch to the new home
   - title: Hide the boat
-  - title: Decorate the reef
+  - title: Move in
   - title: Decorate the new home
     completion:
       - internal

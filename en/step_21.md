@@ -1,23 +1,35 @@
-## Decorate the new home
+## Move in
 
-Make the new home a place Pweza wants to live.
-
-You're still working on the **Stage**.
-
-![The Stage with the reef backdrop.](images/stage-step3.png){:width="100px"}
+Move Pweza into the new home.
 
 ## Step 1
 
-Click on the **new home** backdrop.
+Click on the **pweza sprite**.
+
+![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
 ## Step 2
 
-Paint Pweza's new home.
+Put Pweza in the middle of the new home.
 
-Leave space in the middle of the sea floor for Pweza.
+```blocks3
++when backdrop switches to [new home v]
++go to x: (0) y: (-140)
+```
 
-![A new home with seaweed on a clean sea floor.](images/step_21.png){:width="450px"}
+## Step 3
+
+Make Pweza look happy and say something.
+
+```blocks3
+when backdrop switches to [new home v]
+go to x: (0) y: (-140)
++switch costume to (move1 v)
++say [My new home!]
+```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza to the home on the reef to check that your new home shows.
+Click the **Green Flag** and move Pweza to the home on the reef to check that Pweza moves into the new home and says My new home!
+
+![Pweza moves into the new home and says My new home!](images/step_21.gif){:width="450px"}

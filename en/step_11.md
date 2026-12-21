@@ -1,62 +1,35 @@
-## Move the boat
+## Decorate the reef
 
-Make a boat move across the top of the reef while Pweza looks for a home.
+The reef in the starter is simple.
+
+Paint it to make the game your own.
 
 ## Step 1
 
-Click on the **boat sprite**.
+Click on the **Stage**.
 
-![boat sprite](images/boat-sprite.png){:width="100px"}
+![The Stage with the reef backdrop.](images/stage-step3.png){:width="100px"}
 
 ## Step 2
 
-Bring the boat in at the top right when the search starts.
+Open the **Backdrops** tab.
 
-```blocks3
-+when I receive [search for home v]
-+go to x: (280) y: (170)
-+show
-```
+![The Backdrops tab in Scratch.](images/backdrops-tab.png){:width="450px"}
 
 ## Step 3
 
-Make the boat sail across the top of the reef and back, again and again.
-
-```blocks3
-when I receive [search for home v]
-go to x: (280) y: (170)
-show
-+forever
-glide (12) secs to x: (-280) y: (170)
-glide (12) secs to x: (280) y: (170)
-+end
-```
+Click on the **reef** backdrop.
 
 ## Step 4
 
-Make each trip across the reef take a different time.
+Paint the reef, for example with seaweed, shells and fish.
 
-```blocks3
-when I receive [search for home v]
-go to x: (280) y: (170)
-show
-forever
-glide (pick random (10) to (14)) secs to x: (-280) y: (170)
-glide (pick random (10) to (14)) secs to x: (280) y: (170)
-end
-```
+![A reef with seaweed and a coral home.](images/step_11.png){:width="450px"}
 
-## Step 5
-
-Hide the boat at the start.
-
-```blocks3
-+when green flag clicked
-+hide
-```
+> [!TIP]
+>
+> Keep the rocks the same purple, so Pweza can still hide on them.
 
 ## Now run your code
 
-Click the **Green Flag** and check that the boat shows when the backdrop changes to the **reef**, then glides across the top of the stage and back.
-
-![The boat glides across the top of the reef.](images/step_11.png){:width="450px"}
+Click the **Green Flag** and stay on a purple rock to check that Pweza still fades.

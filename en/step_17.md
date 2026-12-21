@@ -1,38 +1,18 @@
-## Add a home sound
+## Reach the new home
 
-Play a sound when Pweza finds the new home.
+End the search when Pweza reaches the home on the reef.
 
 You're still working on the **pweza sprite**.
 
 ![pweza sprite](images/pweza-sprite.png){:width="100px"}
 
-## Step 1
-
-Open the **Sounds** tab.
-
-![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
-
-## Step 2
-
-Click **Choose a Sound**, then pick a sound you like.
-
-![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
-
-## Step 3
-
-Open the **Code** tab.
-
-![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
-
-## Step 4
-
-Play your sound when Pweza reaches the home.
+Swap the `forever`{:class="block3control"} loop for a `repeat until`{:class="block3control"} loop, so the search ends when Pweza reaches the home.
 
 ```blocks3
 when I receive [search for home v]
-go to x: (-189) y: (-116)
+go to x: (-189) y: (-140)
 switch costume to (move1 v)
-repeat until <touching color [#b4463e]?>
++repeat until <(x position) > (180)>
 if <key (right arrow v) pressed?> then
 start sound (Plunge v)
 change x by (15)
@@ -69,11 +49,11 @@ switch costume to (surprise v)
 say [Oh no, spotted!] for (3) seconds
 broadcast (search for home v)
 end
-end
-+start sound (Collect v)
-switch backdrop to (new home v)
++end
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza to the home on the reef to check that your sound plays.
+Click the **Green Flag** and move Pweza to the home on the reef to check that Pweza stops there.
+
+![Pweza stops at the home on the reef.](images/step_17.gif){:width="450px"}

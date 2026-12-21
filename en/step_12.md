@@ -1,83 +1,68 @@
-## Spotted by the boat
+## Move the boat
 
-The boat has a light.
-
-Make the boat spot Pweza when the light touches Pweza.
+Make a boat move across the top of the reef while Pweza looks for a home.
 
 ## Step 1
 
-Click on the **pweza sprite**.
+Click on the **boat sprite**.
 
-![pweza sprite](images/pweza-sprite.png){:width="100px"}
+![boat sprite](images/boat-sprite.png){:width="100px"}
 
 ## Step 2
 
-Check whether Pweza is touching the **boat**, at the bottom of the loop.
+Open the **Code** tab.
 
-```blocks3
-when I receive [search for home v]
-go to x: (-189) y: (-116)
-switch costume to (move1 v)
-repeat until <touching color [#b4463e]?>
-if <key (right arrow v) pressed?> then
-start sound (Plunge v)
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <key (left arrow v) pressed?> then
-start sound (Plunge v)
-change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <touching color [#8e6aa6]?> then
-if <(camouflage) < (70)> then
-change [camouflage v] by (2)
-end
-else
-if <(camouflage) > (0)> then
-change [camouflage v] by (-10)
-end
-end
-set [ghost v] effect to (camouflage)
-+if <touching (boat v)?> then
-+end
-end
-```
+![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
 
 ## Step 3
 
-Make Pweza look surprised and say something.
+Bring the boat in at the top right when the search starts.
 
 ```blocks3
-if <touching (boat v)?> then
-+switch costume to (surprise v)
-+say [Oh no, spotted!] for (3) seconds
-end
++when I receive [search for home v]
++go to x: (280) y: (170)
++show
 ```
 
 ## Step 4
 
-Only spot Pweza while the camouflage is less than `70`{:class="block3operators"}.
+Make the boat sail across the top of the reef and back, again and again.
 
 ```blocks3
-if <<touching (boat v)?> and <(camouflage) < (70)>> then
-switch costume to (surprise v)
-say [Oh no, spotted!] for (3) seconds
+when I receive [search for home v]
+go to x: (280) y: (170)
+show
++forever
+glide (12) secs to x: (-280) y: (170)
+glide (12) secs to x: (280) y: (170)
++end
+```
+
+## Step 5
+
+Make each trip across the reef take a different time.
+
+```blocks3
+when I receive [search for home v]
+go to x: (280) y: (170)
+show
+forever
+glide (pick random (10) to (14)) secs to x: (-280) y: (170)
+glide (pick random (10) to (14)) secs to x: (280) y: (170)
 end
+```
+
+## Step 6
+
+Hide the boat at the start.
+
+```blocks3
++when green flag clicked
++hide
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza under the boat's light to check that Pweza switches to the surprise costume and says Oh no, spotted!
+Click the **Green Flag** and check that the boat shows when the backdrop changes to the **reef**, then glides across the top of the stage and back.
 
-![Pweza switches to the surprise costume under the boat's light.](images/step12.png){:width="450px"}
+![The boat glides across the top of the reef.](images/step_12.png){:width="450px"}
