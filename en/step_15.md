@@ -1,4 +1,4 @@
-## Back to the start
+## Send Pweza back to the start
 
 Send Pweza back to the start after being spotted.
 

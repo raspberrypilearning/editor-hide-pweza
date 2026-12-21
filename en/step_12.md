@@ -21,6 +21,7 @@ Bring the boat in at the top right when the search starts.
 ```blocks3
 +when I receive [search for home v]
 +go to x: (280) y: (170)
++go to [front v] layer
 +show
 ```
 
@@ -31,6 +32,7 @@ Make the boat sail across the top of the reef and back, again and again.
 ```blocks3
 when I receive [search for home v]
 go to x: (280) y: (170)
+go to [front v] layer
 show
 +forever
 glide (12) secs to x: (-280) y: (170)
@@ -45,6 +47,7 @@ Make each trip across the reef take a different time.
 ```blocks3
 when I receive [search for home v]
 go to x: (280) y: (170)
+go to [front v] layer
 show
 forever
 glide (pick random (10) to (14)) secs to x: (-280) y: (170)

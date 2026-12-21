@@ -1,4 +1,4 @@
-## Spotted by the boat
+## Spot Pweza from the boat
 
 The boat has a light.
 

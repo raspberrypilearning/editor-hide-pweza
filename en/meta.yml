@@ -14,20 +14,20 @@ steps:
   - title: Swim left
   - title: Animate the swim
   - title: Add a swimming sound
-  - title: Fade on the rocks
+  - title: Fade Pweza on the rocks
   - title: Stop Pweza vanishing
   - title: Show Pweza again
   - title: Decorate the reef
   - title: Move the boat
-  - title: Spotted by the boat
+  - title: Spot Pweza from the boat
   - title: Add a spotted sound
-  - title: Back to the start
+  - title: Send Pweza back to the start
   - title: Warn the player
   - title: Reach the new home
   - title: Add a home sound
   - title: Switch to the new home
   - title: Hide the boat
-  - title: Move in
+  - title: Set up the new home
   - title: Decorate the new home
     completion:
       - internal

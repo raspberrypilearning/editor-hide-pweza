@@ -22,7 +22,9 @@ Click on the **reef** backdrop.
 
 ## Step 4
 
-Paint the reef, for example with seaweed, shells and fish.
+Use the paint tools to add detail to the reef.
+
+You could add seaweed, shells and fish.
 
 ![A reef with seaweed and a coral home.](images/step_11.png){:width="450px"}
 

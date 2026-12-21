@@ -1,4 +1,4 @@
-## Fade on the rocks
+## Fade Pweza on the rocks
 
 Make Pweza fade when Pweza stays on a purple rock.
 

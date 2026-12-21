@@ -58,4 +58,4 @@ start sound (Collect v)
 
 Click the **Green Flag** and move Pweza to the home on the reef to check that the backdrop changes to the **new home**.
 
-![The backdrop changes to the new home.](images/step_19.gif){:width="450px"}
+![The backdrop changes to the new home.](images/step_19.png){:width="450px"}

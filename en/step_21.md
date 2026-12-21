@@ -1,4 +1,4 @@
-## Move in
+## Set up the new home
 
 Move Pweza into the new home.
 
@@ -19,12 +19,11 @@ Put Pweza in the middle of the new home.
 
 ## Step 3
 
-Make Pweza look happy and say something.
+Make Pweza say something.
 
 ```blocks3
 when backdrop switches to [new home v]
 go to x: (0) y: (-140)
-+switch costume to (move1 v)
 +say [My new home!]
 ```
 
@@ -32,4 +31,4 @@ go to x: (0) y: (-140)
 
 Click the **Green Flag** and move Pweza to the home on the reef to check that Pweza moves into the new home and says My new home!
 
-![Pweza moves into the new home and says My new home!](images/step_21.gif){:width="450px"}
+![Pweza moves into the new home and says My new home!](images/step_21.png){:width="450px"}

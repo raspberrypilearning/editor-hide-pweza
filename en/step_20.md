@@ -20,5 +20,3 @@ Make the boat disappear when Pweza moves into the new home.
 ## Now run your code
 
 Click the **Green Flag** and move Pweza to the home on the reef to check that the boat disappears.
-
-![The boat disappears when Pweza reaches the new home.](images/step_20.gif){:width="450px"}

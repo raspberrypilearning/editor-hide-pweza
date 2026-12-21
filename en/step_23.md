@@ -2,27 +2,33 @@
 
 Make the game your own.
 
-## More hiding places
+## Make more hiding places
 
-Paint more purple rocks on the reef backdrop.
+Paint more purple rocks on the reef, so Pweza has more places to hide.
 
-Use the same purple, so Pweza can hide on them too.
+Use the same purple as the other rocks.
 
-## Two boats
+## Add sound loops
 
-Duplicate the boat and give it different glide times.
+Add music that plays over and over while the game runs.
 
-The two boats cross the reef at different speeds, so the player has to watch both.
+## Add a scoreboard
 
-## Harder to hide
+Make a score that shows on the Stage.
 
-Make the camouflage change more slowly, so Pweza has to stay still for longer.
+You could add a point each time Pweza hides from the boat.
 
-## Count the times spotted
+## Give Pweza lives
 
-Make a variable that counts how many times the boat spots Pweza.
+Give Pweza three lives, and take one away each time the boat spots Pweza.
 
-## Welcome to the new home
+End the game when Pweza has no lives left.
+
+## Animate the backdrops
+
+Make the reef and the new home move, with things like swaying seaweed or rising bubbles.
+
+## Add a sea creature to the new home
 
 Add another sea creature to the new home.
 

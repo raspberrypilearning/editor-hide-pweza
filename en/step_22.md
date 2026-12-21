@@ -6,7 +6,7 @@ Make the new home a place Pweza wants to live.
 
 Click on the **Stage**.
 
-![The Stage with the reef backdrop.](images/stage-step3.png){:width="100px"}
+![The Stage with the reef backdrop.](images/stage-reef.png){:width="100px"}
 
 ## Step 2
 
@@ -16,11 +16,11 @@ Open the **Backdrops** tab.
 
 ## Step 3
 
-Click on the **new home** backdrop.
+Click on **new home**.
 
 ## Step 4
 
-Paint Pweza's new home.
+Use the paint tools to add to the new home.
 
 Leave space in the middle of the sea floor for Pweza.
 

@@ -55,5 +55,3 @@ end
 ## Now run your code
 
 Click the **Green Flag** and move Pweza to the home on the reef to check that Pweza stops there.
-
-![Pweza stops at the home on the reef.](images/step_17.gif){:width="450px"}
