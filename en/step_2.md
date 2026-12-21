@@ -7,7 +7,7 @@ Introduce Pweza, an octopus who needs a new home.
 Click on the **pweza sprite**.
 
 ![pweza sprite](images/pweza-sprite.png){:width="100px"}
-
+ 
 ## Step 2
 
 Pweza already moves to the bottom left of the stage when the **Green Flag** is clicked.
