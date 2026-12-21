@@ -15,6 +15,7 @@ if <touching color [#8e6aa6]?> then
 +if <> then
 change [camouflage v] by (2)
 +end
+else
 end
 ```
 
@@ -27,6 +28,7 @@ if <touching color [#8e6aa6]?> then
 if <(camouflage) < (70)> then
 change [camouflage v] by (2)
 end
+else
 end
 ```
 

@@ -43,7 +43,9 @@ if <(camouflage) < (70)> then
 change [camouflage v] by (2)
 end
 else
-set [camouflage v] to (0)
+if <(camouflage) > (0)> then
+change [camouflage v] by (-10)
+end
 end
 set [ghost v] effect to (camouflage)
 +if <> then
@@ -84,7 +86,9 @@ if <(camouflage) < (70)> then
 change [camouflage v] by (2)
 end
 else
-set [camouflage v] to (0)
+if <(camouflage) > (0)> then
+change [camouflage v] by (-10)
+end
 end
 set [ghost v] effect to (camouflage)
 if <touching (boat v)?> then

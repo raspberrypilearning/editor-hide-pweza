@@ -1,6 +1,6 @@
-## Add a home sound
+## Move in
 
-A sound plays when Pweza finds the new home.
+Pweza moves into the new home.
 
 You're still working on the **pweza sprite**.
 
@@ -8,70 +8,26 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Open the **Sounds** tab.
+Put Pweza in the middle of the new home.
 
-![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
+```blocks3
++when backdrop switches to [new home v]
++go to x: (0) y: (-140)
+```
 
 ## Step 2
 
-Click **Choose a Sound**, then pick a sound you like.
-
-![The Choose a Sound button.](images/sound-choose.png){:width="250px"}
-
-## Step 3
-
-Open the **Code** tab.
-
-![The Code tab in Scratch.](images/code-tab.png){:width="450px"}
-
-## Step 4
-
-Play your sound when Pweza reaches the home.
+Make Pweza look happy and say something.
 
 ```blocks3
-when I receive [search for home v]
-go to x: (-189) y: (-116)
-switch costume to (move1 v)
-repeat until <touching color [#b4463e]?>
-if <key (right arrow v) pressed?> then
-start sound (Plunge v)
-change x by (15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <key (left arrow v) pressed?> then
-start sound (Plunge v)
-change x by (-15)
-switch costume to (move2 v)
-wait (0.1) seconds
-switch costume to (move3 v)
-wait (0.1) seconds
-switch costume to (move2 v)
-wait (0.1) seconds
-end
-if <touching color [#8e6aa6]?> then
-if <(camouflage) < (70)> then
-change [camouflage v] by (2)
-end
-else
-set [camouflage v] to (0)
-end
-set [ghost v] effect to (camouflage)
-if <<touching (boat v)?> and <(camouflage) < (70)>> then
-start sound (Disconnect v)
-switch costume to (surprise v)
-say [Oh no, spotted!] for (3) seconds
-broadcast (search for home v)
-end
-end
-+start sound (Collect v)
-switch backdrop to (new home v)
+when backdrop switches to [new home v]
+go to x: (0) y: (-140)
++switch costume to (move1 v)
++say [My new home!]
 ```
 
 ## Now run your code
 
-Click the **Green Flag** and move Pweza to the home on the reef to check that your sound plays.
+Click the **Green Flag** and move Pweza to the home on the reef to check that Pweza moves into the new home and says My new home!
+
+![Pweza moves into the new home and says My new home!](images/step_18.gif){:width="450px"}

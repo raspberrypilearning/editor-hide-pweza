@@ -16,7 +16,7 @@ You're still working on the **pweza sprite**.
 
 ## Step 1
 
-Add a new check below the **left arrow** check.
+Add a new check below the **left arrow** check, using an `if then else`{:class="block3control"} block.
 
 ```blocks3
 when I receive [search for home v]
@@ -43,6 +43,7 @@ switch costume to (move2 v)
 wait (0.1) seconds
 end
 +if <> then
++else
 +end
 end
 ```
@@ -53,6 +54,7 @@ Check whether Pweza is touching a colour.
 
 ```blocks3
 if <touching color [#8e6aa6]?> then
+else
 end
 ```
 
@@ -69,6 +71,7 @@ Make the camouflage go up while Pweza is on the rock.
 ```blocks3
 if <touching color [#8e6aa6]?> then
 +change [camouflage v] by (2)
+else
 end
 ```
 
@@ -102,6 +105,7 @@ wait (0.1) seconds
 end
 if <touching color [#8e6aa6]?> then
 change [camouflage v] by (2)
+else
 end
 +set [ghost v] effect to (camouflage)
 end
