@@ -1,4 +1,4 @@
-## Stop Pweza vanishing
+## Make Pweza visible on rocks
 
 Stop the fading before Pweza disappears.
 

@@ -1,6 +1,6 @@
-## Meet Pweza
+## Introduce Pweza
 
-Introduce Pweza, an octopus who needs a new home.
+Explain the game and add a sad costume.
    
 ## Step 1
 
@@ -40,4 +40,4 @@ switch costume to (sad v)
 
 Click the **Green Flag** and check that Pweza switches to the sad costume and says both lines.
 
-![Pweza says My home is full of rubbish! in the old home.](images/step2.png){:width="450px"}
+![Pweza says My home is full of rubbish! in the old home.](images/step_2.png){:width="450px"}

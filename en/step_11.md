@@ -8,7 +8,7 @@ Paint it to make the game your own.
 
 Click on the **Stage**.
 
-![The Stage with the reef backdrop.](images/stage-step3.png){:width="100px"}
+![The Stage with the reef backdrop.](images/stage-reef.png){:width="100px"}
 
 ## Step 2
 

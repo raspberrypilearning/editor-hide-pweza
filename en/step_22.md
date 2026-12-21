@@ -6,7 +6,7 @@ Make the new home a place Pweza wants to live.
 
 Click on the **Stage**.
 
-![The Stage with the reef backdrop.](images/stage-reef.png){:width="100px"}
+![The Stage with the reef backdrop.](images/stage-reef-decorated.png){:width="100px"}
 
 ## Step 2
 

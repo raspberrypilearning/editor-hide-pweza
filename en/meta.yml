@@ -5,17 +5,17 @@ listed: false
 landing: true
 pdf: false
 steps:
-  - title: Draw rubbish in the old home
+  - title: Paint the rubbish
     completion:
       - engaged
-  - title: Meet Pweza
+  - title: Introduce Pweza
   - title: Go to the reef
   - title: Swim right
   - title: Swim left
   - title: Animate the swim
   - title: Add a swimming sound
   - title: Fade Pweza on the rocks
-  - title: Stop Pweza vanishing
+  - title: Make Pweza visible on rocks
   - title: Show Pweza again
   - title: Decorate the reef
   - title: Move the boat

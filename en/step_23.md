@@ -28,7 +28,7 @@ End the game when Pweza has no lives left.
 
 Make the reef and the new home move, with things like swaying seaweed or rising bubbles.
 
-## Add a sea creature to the new home
+## Add more sea creatures
 
 Add another sea creature to the new home.
 

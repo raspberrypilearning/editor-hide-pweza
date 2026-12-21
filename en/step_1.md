@@ -1,4 +1,4 @@
-## Draw rubbish in the old home
+## Paint the rubbish
 
 Fill Pweza's old home with rubbish.
 
@@ -8,7 +8,7 @@ The starter project is open beside these instructions, with the pweza and boat s
 
 Click on the **Stage**.
 
-![The Stage with the old home backdrop.](images/step2-stage.png){:width="100px"}
+![The Stage with the old home backdrop.](images/stage-old-home.png){:width="100px"}
 
 ## Step 2
 
@@ -43,4 +43,4 @@ Make the game start in the **old home**.
 
 Click the **Green Flag** and check that your old home with rubbish shows on the stage.
 
-![Pweza in the old home with rubbish on the sea floor.](images/step1.png){:width="450px"}
+![Pweza in the old home with rubbish on the sea floor.](images/step_1.png){:width="450px"}

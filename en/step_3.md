@@ -43,4 +43,4 @@ switch backdrop to (reef v)
 
 Click the **Green Flag** and check that the backdrop changes to the **reef** after Pweza talks.
 
-![Pweza on the reef backdrop.](images/step3.png){:width="450px"}
+![Pweza on the reef backdrop.](images/step_3.png){:width="450px"}
